@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-chain-fountain-ko",
-      "slug": "curious-chain-fountain",
-      "title": "구슬 사슬은 왜 위로 솟구칠까",
-      "language": "ko",
-      "video": "curious-chain-fountain-ko.mp4",
-      "caption": "curious-chain-fountain-ko.txt",
-      "cover": "curious-chain-fountain-ko-cover.jpg",
-      "video_sha256": "770792583b4cc6037584e43eceb70b91b5fcee7fea4a909f854fd85b8f1d5572",
-      "caption_sha256": "654a597a93f42fc13113d09ad676726a3ea687316fd8b26414bdea157064f52b",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-chain-fountain",
-      "slot": "A",
-      "scheduled_at": "2026-11-24T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "physics",
-        "keywords": [
-          "구슬 사슬",
-          "사슬 분수",
-          "사슬 장력"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#사슬분수",
-          "#장력",
-          "#역학"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-chain-fountain"
-      },
-      "creation_id": "18167335303537390",
-      "publish_requested_at": "2026-11-30T17:04:03.631977+09:00",
-      "media_id": "18061284395652380"
-    },
-    {
       "id": "curious-singing-capacitor-ko",
       "slug": "curious-singing-capacitor",
       "title": "충전기는 왜 찌잉 소리를 낼까",
@@ -6684,6 +6639,54 @@
       "permalink": "https://www.instagram.com/reel/DgE6DBbkaas/",
       "published_at": "2026-11-23T17:04:13+09:00",
       "at": "2026-11-23T17:04:13+09:00"
+    },
+    {
+      "id": "curious-chain-fountain-ko",
+      "slug": "curious-chain-fountain",
+      "title": "구슬 사슬은 왜 위로 솟구칠까",
+      "language": "ko",
+      "video": "curious-chain-fountain-ko.mp4",
+      "caption": "curious-chain-fountain-ko.txt",
+      "cover": "curious-chain-fountain-ko-cover.jpg",
+      "video_sha256": "770792583b4cc6037584e43eceb70b91b5fcee7fea4a909f854fd85b8f1d5572",
+      "caption_sha256": "654a597a93f42fc13113d09ad676726a3ea687316fd8b26414bdea157064f52b",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-chain-fountain",
+      "slot": "A",
+      "scheduled_at": "2026-11-24T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "physics",
+        "keywords": [
+          "구슬 사슬",
+          "사슬 분수",
+          "사슬 장력"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#사슬분수",
+          "#장력",
+          "#역학"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-chain-fountain"
+      },
+      "creation_id": "18167335303537390",
+      "publish_requested_at": "2026-11-30T17:04:03.631977+09:00",
+      "media_id": "18061284395652380",
+      "permalink": "https://www.instagram.com/reel/DgW7l_qB9nr/",
+      "published_at": "2026-11-30T17:04:05+09:00",
+      "at": "2026-11-30T17:04:05+09:00"
     }
   ],
   "cancelled_for_remake": [
