@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-chain-fountain-en",
-      "slug": "curious-chain-fountain",
-      "title": "Why does a chain leap out of a beaker?",
-      "language": "en",
-      "video": "curious-chain-fountain-en.mp4",
-      "caption": "curious-chain-fountain-en.txt",
-      "cover": "curious-chain-fountain-en-cover.jpg",
-      "video_sha256": "3fa7bc70e02770b01acd95cd3d82b35a950fb3076f130809c262cab5ab603673",
-      "caption_sha256": "68d37d4274cc4255644354b0bc70ca8ba01a3904c8c4da6ac12ead8ef12ff2ae",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-chain-fountain",
-      "slot": "A",
-      "scheduled_at": "2026-11-24T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "physics",
-        "keywords": [
-          "bead chain",
-          "chain fountain",
-          "chain tension"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#chainfountain",
-          "#tension",
-          "#mechanics"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-chain-fountain"
-      },
-      "creation_id": "18136834717768269",
-      "publish_requested_at": "2026-11-30T17:05:00.446552+09:00",
-      "media_id": "18103594082436599"
-    },
-    {
       "id": "curious-singing-capacitor-en",
       "slug": "curious-singing-capacitor",
       "title": "Why do chargers whine?",
@@ -5785,6 +5740,53 @@
       "media_id": "18025699652931978",
       "permalink": "https://www.instagram.com/reel/DgE6EpCGW6s/",
       "published_at": "2026-11-23T17:04:27+09:00"
+    },
+    {
+      "id": "curious-chain-fountain-en",
+      "slug": "curious-chain-fountain",
+      "title": "Why does a chain leap out of a beaker?",
+      "language": "en",
+      "video": "curious-chain-fountain-en.mp4",
+      "caption": "curious-chain-fountain-en.txt",
+      "cover": "curious-chain-fountain-en-cover.jpg",
+      "video_sha256": "3fa7bc70e02770b01acd95cd3d82b35a950fb3076f130809c262cab5ab603673",
+      "caption_sha256": "68d37d4274cc4255644354b0bc70ca8ba01a3904c8c4da6ac12ead8ef12ff2ae",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-chain-fountain",
+      "slot": "A",
+      "scheduled_at": "2026-11-24T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "physics",
+        "keywords": [
+          "bead chain",
+          "chain fountain",
+          "chain tension"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#chainfountain",
+          "#tension",
+          "#mechanics"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-chain-fountain"
+      },
+      "creation_id": "18136834717768269",
+      "publish_requested_at": "2026-11-30T17:05:00.446552+09:00",
+      "media_id": "18103594082436599",
+      "permalink": "https://www.instagram.com/reel/DgW7sgUhul8/",
+      "published_at": "2026-11-30T17:05:03+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
