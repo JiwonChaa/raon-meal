@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-singing-capacitor-ko",
-      "slug": "curious-singing-capacitor",
-      "title": "충전기는 왜 찌잉 소리를 낼까",
-      "language": "ko",
-      "video": "curious-singing-capacitor-ko.mp4",
-      "caption": "curious-singing-capacitor-ko.txt",
-      "cover": "curious-singing-capacitor-ko-cover.jpg",
-      "video_sha256": "f5acb7973584aa0a7a26495a857f6c22331aed0700d7e40e8c321238e081f749",
-      "caption_sha256": "315bd5d4c9bf725b8764e86c9fbacf3af905caa5684ddedc81770f3d3d38af03",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-singing-capacitor",
-      "slot": "A",
-      "scheduled_at": "2026-11-25T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "acoustics",
-        "keywords": [
-          "충전기 찌잉 소리",
-          "세라믹 커패시터",
-          "기판 진동"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#커패시터",
-          "#전자회로",
-          "#소음"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-singing-capacitor"
-      },
-      "creation_id": "18167576824537390",
-      "publish_requested_at": "2026-12-01T17:03:56.260983+09:00",
-      "media_id": "18084566678425399"
-    },
-    {
       "id": "curious-falling-slinky-ko",
       "slug": "curious-falling-slinky",
       "title": "놓았는데 아래쪽이 안 떨어진다",
@@ -6690,6 +6645,54 @@
       "permalink": "https://www.instagram.com/reel/DgW7l_qB9nr/",
       "published_at": "2026-11-30T17:04:05+09:00",
       "at": "2026-11-30T17:04:05+09:00"
+    },
+    {
+      "id": "curious-singing-capacitor-ko",
+      "slug": "curious-singing-capacitor",
+      "title": "충전기는 왜 찌잉 소리를 낼까",
+      "language": "ko",
+      "video": "curious-singing-capacitor-ko.mp4",
+      "caption": "curious-singing-capacitor-ko.txt",
+      "cover": "curious-singing-capacitor-ko-cover.jpg",
+      "video_sha256": "f5acb7973584aa0a7a26495a857f6c22331aed0700d7e40e8c321238e081f749",
+      "caption_sha256": "315bd5d4c9bf725b8764e86c9fbacf3af905caa5684ddedc81770f3d3d38af03",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-singing-capacitor",
+      "slot": "A",
+      "scheduled_at": "2026-11-25T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "acoustics",
+        "keywords": [
+          "충전기 찌잉 소리",
+          "세라믹 커패시터",
+          "기판 진동"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#커패시터",
+          "#전자회로",
+          "#소음"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-singing-capacitor"
+      },
+      "creation_id": "18167576824537390",
+      "publish_requested_at": "2026-12-01T17:03:56.260983+09:00",
+      "media_id": "18084566678425399",
+      "permalink": "https://www.instagram.com/reel/DgZgYSotsQw/",
+      "published_at": "2026-12-01T17:03:59+09:00",
+      "at": "2026-12-01T17:03:59+09:00"
     }
   ],
   "cancelled_for_remake": [
