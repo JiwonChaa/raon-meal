@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-falling-slinky-en",
-      "slug": "curious-falling-slinky",
-      "title": "Let go, and the bottom doesn't fall",
-      "language": "en",
-      "video": "curious-falling-slinky-en.mp4",
-      "caption": "curious-falling-slinky-en.txt",
-      "cover": "curious-falling-slinky-en-cover.jpg",
-      "video_sha256": "522552b7410c8b4c44973f3104e7eed03763871d77de885bcfa6f978fb799f90",
-      "caption_sha256": "65c2bdb9dc92ea565a6805308c66679772a0230e1ddafdbbdd63fe1783c976b7",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-falling-slinky",
-      "slot": "A",
-      "scheduled_at": "2026-11-26T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "physics",
-        "keywords": [
-          "spring toy",
-          "falling spring",
-          "center of mass"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#spring",
-          "#tension",
-          "#centerofmass"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-falling-slinky"
-      },
-      "creation_id": "18137190517768269",
-      "publish_requested_at": "2026-12-02T17:04:19.180333+09:00",
-      "media_id": "18045426311847298"
-    },
-    {
       "id": "curious-sugar-monochromator-en",
       "slug": "curious-sugar-monochromator",
       "title": "Where does sugar water get color?",
@@ -5795,6 +5750,53 @@
       "media_id": "18103778474395837",
       "permalink": "https://www.instagram.com/reel/DgZgVGlp-xB/",
       "published_at": "2026-12-01T17:03:32+09:00"
+    },
+    {
+      "id": "curious-falling-slinky-en",
+      "slug": "curious-falling-slinky",
+      "title": "Let go, and the bottom doesn't fall",
+      "language": "en",
+      "video": "curious-falling-slinky-en.mp4",
+      "caption": "curious-falling-slinky-en.txt",
+      "cover": "curious-falling-slinky-en-cover.jpg",
+      "video_sha256": "522552b7410c8b4c44973f3104e7eed03763871d77de885bcfa6f978fb799f90",
+      "caption_sha256": "65c2bdb9dc92ea565a6805308c66679772a0230e1ddafdbbdd63fe1783c976b7",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-falling-slinky",
+      "slot": "A",
+      "scheduled_at": "2026-11-26T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "physics",
+        "keywords": [
+          "spring toy",
+          "falling spring",
+          "center of mass"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#spring",
+          "#tension",
+          "#centerofmass"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-falling-slinky"
+      },
+      "creation_id": "18137190517768269",
+      "publish_requested_at": "2026-12-02T17:04:19.180333+09:00",
+      "media_id": "18045426311847298",
+      "permalink": "https://www.instagram.com/reel/DgcFNawKSJn/",
+      "published_at": "2026-12-02T17:04:22+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
