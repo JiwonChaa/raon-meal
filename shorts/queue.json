@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-falling-slinky-ko",
-      "slug": "curious-falling-slinky",
-      "title": "놓았는데 아래쪽이 안 떨어진다",
-      "language": "ko",
-      "video": "curious-falling-slinky-ko.mp4",
-      "caption": "curious-falling-slinky-ko.txt",
-      "cover": "curious-falling-slinky-ko-cover.jpg",
-      "video_sha256": "d170c84bd5f29b395cd1d95c9d466a01ebf6b3421f2b775efdd90068213762a8",
-      "caption_sha256": "97c297908fbbf3961f26ff84c25b2eba40600b08ba8444fa82c6796cd195ac50",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-falling-slinky",
-      "slot": "A",
-      "scheduled_at": "2026-11-26T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "physics",
-        "keywords": [
-          "용수철 장난감",
-          "떨어지는 용수철",
-          "질량중심 운동"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#용수철",
-          "#장력",
-          "#질량중심"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-falling-slinky"
-      },
-      "creation_id": "18167779795537390",
-      "publish_requested_at": "2026-12-02T17:04:42.200996+09:00",
-      "media_id": "17995472762858525"
-    },
-    {
       "id": "curious-sugar-monochromator-ko",
       "slug": "curious-sugar-monochromator",
       "title": "설탕물에서 왜 색이 나올까",
@@ -6696,6 +6651,54 @@
       "permalink": "https://www.instagram.com/reel/DgZgYSotsQw/",
       "published_at": "2026-12-01T17:03:59+09:00",
       "at": "2026-12-01T17:03:59+09:00"
+    },
+    {
+      "id": "curious-falling-slinky-ko",
+      "slug": "curious-falling-slinky",
+      "title": "놓았는데 아래쪽이 안 떨어진다",
+      "language": "ko",
+      "video": "curious-falling-slinky-ko.mp4",
+      "caption": "curious-falling-slinky-ko.txt",
+      "cover": "curious-falling-slinky-ko-cover.jpg",
+      "video_sha256": "d170c84bd5f29b395cd1d95c9d466a01ebf6b3421f2b775efdd90068213762a8",
+      "caption_sha256": "97c297908fbbf3961f26ff84c25b2eba40600b08ba8444fa82c6796cd195ac50",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-falling-slinky",
+      "slot": "A",
+      "scheduled_at": "2026-11-26T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "physics",
+        "keywords": [
+          "용수철 장난감",
+          "떨어지는 용수철",
+          "질량중심 운동"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#용수철",
+          "#장력",
+          "#질량중심"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-falling-slinky"
+      },
+      "creation_id": "18167779795537390",
+      "publish_requested_at": "2026-12-02T17:04:42.200996+09:00",
+      "media_id": "17995472762858525",
+      "permalink": "https://www.instagram.com/reel/DgcFQeTPpTu/",
+      "published_at": "2026-12-02T17:04:45+09:00",
+      "at": "2026-12-02T17:04:45+09:00"
     }
   ],
   "cancelled_for_remake": [
