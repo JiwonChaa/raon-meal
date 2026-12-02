@@ -48,7 +48,8 @@
         "controlled_change": "second_visible_result",
         "pair_id": "curious-falling-slinky"
       },
-      "creation_id": "18137190517768269"
+      "creation_id": "18137190517768269",
+      "publish_requested_at": "2026-12-02T17:04:19.180333+09:00"
     },
     {
       "id": "curious-sugar-monochromator-en",
