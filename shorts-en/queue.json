@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-sugar-monochromator-en",
-      "slug": "curious-sugar-monochromator",
-      "title": "Where does sugar water get color?",
-      "language": "en",
-      "video": "curious-sugar-monochromator-en.mp4",
-      "caption": "curious-sugar-monochromator-en.txt",
-      "cover": "curious-sugar-monochromator-en-cover.jpg",
-      "video_sha256": "c4fd8548d3f8a44d00af5920b3f624b977d29329b3caa032a5e4499b1f0f3eb5",
-      "caption_sha256": "5ddae3c5d0d438c5cb58aabe19ef82806c62981d76e072022a5b85498f4d9f7d",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-sugar-monochromator",
-      "slot": "A",
-      "scheduled_at": "2026-11-27T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "optics",
-        "keywords": [
-          "sugar water",
-          "crossed polarizers",
-          "optical rotation"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#polarization",
-          "#opticalrotation",
-          "#optics"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-sugar-monochromator"
-      },
-      "creation_id": "18137369884768269",
-      "publish_requested_at": "2026-12-03T17:04:20.149289+09:00",
-      "media_id": "17984833779134971"
-    },
-    {
       "id": "curious-stone-skipping-en",
       "slug": "curious-stone-skipping",
       "title": "Why do flat stones skip on water?",
@@ -5800,6 +5755,53 @@
       "media_id": "18045426311847298",
       "permalink": "https://www.instagram.com/reel/DgcFNawKSJn/",
       "published_at": "2026-12-02T17:04:22+09:00"
+    },
+    {
+      "id": "curious-sugar-monochromator-en",
+      "slug": "curious-sugar-monochromator",
+      "title": "Where does sugar water get color?",
+      "language": "en",
+      "video": "curious-sugar-monochromator-en.mp4",
+      "caption": "curious-sugar-monochromator-en.txt",
+      "cover": "curious-sugar-monochromator-en-cover.jpg",
+      "video_sha256": "c4fd8548d3f8a44d00af5920b3f624b977d29329b3caa032a5e4499b1f0f3eb5",
+      "caption_sha256": "5ddae3c5d0d438c5cb58aabe19ef82806c62981d76e072022a5b85498f4d9f7d",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-sugar-monochromator",
+      "slot": "A",
+      "scheduled_at": "2026-11-27T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "optics",
+        "keywords": [
+          "sugar water",
+          "crossed polarizers",
+          "optical rotation"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#polarization",
+          "#opticalrotation",
+          "#optics"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-sugar-monochromator"
+      },
+      "creation_id": "18137369884768269",
+      "publish_requested_at": "2026-12-03T17:04:20.149289+09:00",
+      "media_id": "17984833779134971",
+      "permalink": "https://www.instagram.com/reel/Dgep_ybSOtW/",
+      "published_at": "2026-12-03T17:04:22+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
