@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-sugar-monochromator-ko",
-      "slug": "curious-sugar-monochromator",
-      "title": "설탕물에서 왜 색이 나올까",
-      "language": "ko",
-      "video": "curious-sugar-monochromator-ko.mp4",
-      "caption": "curious-sugar-monochromator-ko.txt",
-      "cover": "curious-sugar-monochromator-ko-cover.jpg",
-      "video_sha256": "11ca3e8573a7db2d8ebc7d08d2dffa8677b29550b36c2d5b5c68d87d05831f87",
-      "caption_sha256": "10ee02ef09722d0075b2ec45672a9ffb8751ddb208744de26fb745befabffa93",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-sugar-monochromator",
-      "slot": "A",
-      "scheduled_at": "2026-11-27T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "optics",
-        "keywords": [
-          "엇갈린 편광판",
-          "설탕물 편광 실험",
-          "선광 현상"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#편광",
-          "#선광",
-          "#광학"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-sugar-monochromator"
-      },
-      "creation_id": "18167925256537390",
-      "publish_requested_at": "2026-12-03T17:03:42.515453+09:00",
-      "media_id": "18128795950931089"
-    },
-    {
       "id": "curious-stone-skipping-ko",
       "slug": "curious-stone-skipping",
       "title": "돌은 왜 물 위에서 튈까",
@@ -6702,6 +6657,54 @@
       "permalink": "https://www.instagram.com/reel/DgcFQeTPpTu/",
       "published_at": "2026-12-02T17:04:45+09:00",
       "at": "2026-12-02T17:04:45+09:00"
+    },
+    {
+      "id": "curious-sugar-monochromator-ko",
+      "slug": "curious-sugar-monochromator",
+      "title": "설탕물에서 왜 색이 나올까",
+      "language": "ko",
+      "video": "curious-sugar-monochromator-ko.mp4",
+      "caption": "curious-sugar-monochromator-ko.txt",
+      "cover": "curious-sugar-monochromator-ko-cover.jpg",
+      "video_sha256": "11ca3e8573a7db2d8ebc7d08d2dffa8677b29550b36c2d5b5c68d87d05831f87",
+      "caption_sha256": "10ee02ef09722d0075b2ec45672a9ffb8751ddb208744de26fb745befabffa93",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-sugar-monochromator",
+      "slot": "A",
+      "scheduled_at": "2026-11-27T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "optics",
+        "keywords": [
+          "엇갈린 편광판",
+          "설탕물 편광 실험",
+          "선광 현상"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#편광",
+          "#선광",
+          "#광학"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-sugar-monochromator"
+      },
+      "creation_id": "18167925256537390",
+      "publish_requested_at": "2026-12-03T17:03:42.515453+09:00",
+      "media_id": "18128795950931089",
+      "permalink": "https://www.instagram.com/reel/Dgep8I2OV3R/",
+      "published_at": "2026-12-03T17:03:44+09:00",
+      "at": "2026-12-03T17:03:44+09:00"
     }
   ],
   "cancelled_for_remake": [
