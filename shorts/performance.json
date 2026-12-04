@@ -3201,6 +3201,46 @@
       "total_interactions": 61,
       "shares_per_1000_reach": 6.679,
       "saves_per_1000_reach": 3.817
+    },
+    {
+      "item_id": "curious-singing-capacitor-ko",
+      "media_id": "18084566678425399",
+      "permalink": "https://www.instagram.com/reel/DgZgYSotsQw/",
+      "topic_family": "acoustics",
+      "window_hours": 72,
+      "actual_age_hours": 79.048,
+      "captured_at": "2026-12-04T15:06:51.615689+00:00",
+      "views": 1869,
+      "reach": 1432,
+      "average_watch_time_ms": 8684,
+      "total_watch_time_ms": 12696206,
+      "likes": 8,
+      "comments": 1,
+      "shares": 2,
+      "saved": 4,
+      "total_interactions": 16,
+      "shares_per_1000_reach": 1.397,
+      "saves_per_1000_reach": 2.793
+    },
+    {
+      "item_id": "curious-sugar-monochromator-ko",
+      "media_id": "18128795950931089",
+      "permalink": "https://www.instagram.com/reel/Dgep8I2OV3R/",
+      "topic_family": "optics",
+      "window_hours": 24,
+      "actual_age_hours": 31.052,
+      "captured_at": "2026-12-04T15:06:51.615689+00:00",
+      "views": 1862,
+      "reach": 1480,
+      "average_watch_time_ms": 10524,
+      "total_watch_time_ms": 15586099,
+      "likes": 19,
+      "comments": 0,
+      "shares": 12,
+      "saved": 10,
+      "total_interactions": 41,
+      "shares_per_1000_reach": 8.108,
+      "saves_per_1000_reach": 6.757
     }
   ]
 }
