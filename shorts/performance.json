@@ -3261,6 +3261,26 @@
       "total_interactions": 58,
       "shares_per_1000_reach": 8.451,
       "saves_per_1000_reach": 5.164
+    },
+    {
+      "item_id": "curious-sugar-monochromator-ko",
+      "media_id": "18128795950931089",
+      "permalink": "https://www.instagram.com/reel/Dgep8I2OV3R/",
+      "topic_family": "optics",
+      "window_hours": 72,
+      "actual_age_hours": 81.967,
+      "captured_at": "2026-12-06T18:01:43.456474+00:00",
+      "views": 1988,
+      "reach": 1545,
+      "average_watch_time_ms": 10246,
+      "total_watch_time_ms": 16158372,
+      "likes": 22,
+      "comments": 0,
+      "shares": 12,
+      "saved": 11,
+      "total_interactions": 45,
+      "shares_per_1000_reach": 7.767,
+      "saves_per_1000_reach": 7.12
     }
   ]
 }
