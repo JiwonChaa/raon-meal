@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-stone-skipping-en",
-      "slug": "curious-stone-skipping",
-      "title": "Why do flat stones skip on water?",
-      "language": "en",
-      "video": "curious-stone-skipping-en.mp4",
-      "caption": "curious-stone-skipping-en.txt",
-      "cover": "curious-stone-skipping-en-cover.jpg",
-      "video_sha256": "47d083bc447988bcc1d2e3a2a4ff7cf6f391c80513aa953772bbf05ddf21f866",
-      "caption_sha256": "3a795550eee48a59950f4e4fc20120099bc3d96286d1ff19be6766118fdaa5b6",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-stone-skipping",
-      "slot": "A",
-      "scheduled_at": "2026-11-30T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "fluid",
-        "keywords": [
-          "stone skipping",
-          "best skipping angle",
-          "stone spin"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#stoneskipping",
-          "#fluiddynamics",
-          "#spin"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-stone-skipping"
-      },
-      "creation_id": "18138066391768269",
-      "publish_requested_at": "2026-12-07T17:04:19.401768+09:00",
-      "media_id": "18124185599102257"
-    },
-    {
       "id": "curious-chalk-dots-en",
       "slug": "curious-chalk-dots",
       "title": "Why does pushed chalk leave dots?",
@@ -5805,6 +5760,53 @@
       "media_id": "17984833779134971",
       "permalink": "https://www.instagram.com/reel/Dgep_ybSOtW/",
       "published_at": "2026-12-03T17:04:22+09:00"
+    },
+    {
+      "id": "curious-stone-skipping-en",
+      "slug": "curious-stone-skipping",
+      "title": "Why do flat stones skip on water?",
+      "language": "en",
+      "video": "curious-stone-skipping-en.mp4",
+      "caption": "curious-stone-skipping-en.txt",
+      "cover": "curious-stone-skipping-en-cover.jpg",
+      "video_sha256": "47d083bc447988bcc1d2e3a2a4ff7cf6f391c80513aa953772bbf05ddf21f866",
+      "caption_sha256": "3a795550eee48a59950f4e4fc20120099bc3d96286d1ff19be6766118fdaa5b6",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-stone-skipping",
+      "slot": "A",
+      "scheduled_at": "2026-11-30T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "fluid",
+        "keywords": [
+          "stone skipping",
+          "best skipping angle",
+          "stone spin"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#stoneskipping",
+          "#fluiddynamics",
+          "#spin"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-stone-skipping"
+      },
+      "creation_id": "18138066391768269",
+      "publish_requested_at": "2026-12-07T17:04:19.401768+09:00",
+      "media_id": "18124185599102257",
+      "permalink": "https://www.instagram.com/reel/Dgo9MAgu7Tt/",
+      "published_at": "2026-12-07T17:04:23+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
