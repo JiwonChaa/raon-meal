@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-stone-skipping-ko",
-      "slug": "curious-stone-skipping",
-      "title": "돌은 왜 물 위에서 튈까",
-      "language": "ko",
-      "video": "curious-stone-skipping-ko.mp4",
-      "caption": "curious-stone-skipping-ko.txt",
-      "cover": "curious-stone-skipping-ko-cover.jpg",
-      "video_sha256": "9224874f34597a546ea1675606647b3435459f973cbca1b3d97198ebc037191f",
-      "caption_sha256": "b98c49947427be05fab511dc8a8698659fd6ae9d911c17ccc5a89a0b0ec65db7",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-stone-skipping",
-      "slot": "A",
-      "scheduled_at": "2026-11-30T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "fluid",
-        "keywords": [
-          "물수제비 원리",
-          "물수제비 각도",
-          "돌의 회전"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#물수제비",
-          "#유체역학",
-          "#회전"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-stone-skipping"
-      },
-      "creation_id": "18168533671537390",
-      "publish_requested_at": "2026-12-07T17:03:39.844132+09:00",
-      "media_id": "18152469616675804"
-    },
-    {
       "id": "curious-chalk-dots-ko",
       "slug": "curious-chalk-dots",
       "title": "분필을 밀면 왜 점선이 될까",
@@ -6708,6 +6663,54 @@
       "permalink": "https://www.instagram.com/reel/Dgep8I2OV3R/",
       "published_at": "2026-12-03T17:03:44+09:00",
       "at": "2026-12-03T17:03:44+09:00"
+    },
+    {
+      "id": "curious-stone-skipping-ko",
+      "slug": "curious-stone-skipping",
+      "title": "돌은 왜 물 위에서 튈까",
+      "language": "ko",
+      "video": "curious-stone-skipping-ko.mp4",
+      "caption": "curious-stone-skipping-ko.txt",
+      "cover": "curious-stone-skipping-ko-cover.jpg",
+      "video_sha256": "9224874f34597a546ea1675606647b3435459f973cbca1b3d97198ebc037191f",
+      "caption_sha256": "b98c49947427be05fab511dc8a8698659fd6ae9d911c17ccc5a89a0b0ec65db7",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-stone-skipping",
+      "slot": "A",
+      "scheduled_at": "2026-11-30T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "fluid",
+        "keywords": [
+          "물수제비 원리",
+          "물수제비 각도",
+          "돌의 회전"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#물수제비",
+          "#유체역학",
+          "#회전"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-stone-skipping"
+      },
+      "creation_id": "18168533671537390",
+      "publish_requested_at": "2026-12-07T17:03:39.844132+09:00",
+      "media_id": "18152469616675804",
+      "permalink": "https://www.instagram.com/reel/Dgo9GarS2sI/",
+      "published_at": "2026-12-07T17:03:43+09:00",
+      "at": "2026-12-07T17:03:43+09:00"
     }
   ],
   "cancelled_for_remake": [
