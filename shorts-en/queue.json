@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-chalk-dots-en",
-      "slug": "curious-chalk-dots",
-      "title": "Why does pushed chalk leave dots?",
-      "language": "en",
-      "video": "curious-chalk-dots-en.mp4",
-      "caption": "curious-chalk-dots-en.txt",
-      "cover": "curious-chalk-dots-en-cover.jpg",
-      "video_sha256": "c4d1d1b028120c7f1c1146226443b8fe1bb4dd368b2b38f7dffe60ff03526b5c",
-      "caption_sha256": "df71e96f93c91ecf430a43bee9415b7c519408ceef5383511df3b650476f94cb",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-chalk-dots",
-      "slot": "A",
-      "scheduled_at": "2026-12-01T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "physics",
-        "keywords": [
-          "chalk dots",
-          "blackboard chalk",
-          "friction feedback"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#chalk",
-          "#friction",
-          "#mechanics"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-chalk-dots"
-      },
-      "creation_id": "18138227329768269",
-      "publish_requested_at": "2026-12-08T17:04:32.191708+09:00",
-      "media_id": "18051749285837608"
-    },
-    {
       "id": "curious-bottle-flip-en",
       "slug": "curious-bottle-flip",
       "title": "Why does a flipped bottle land upright?",
@@ -5810,6 +5765,53 @@
       "media_id": "18124185599102257",
       "permalink": "https://www.instagram.com/reel/Dgo9MAgu7Tt/",
       "published_at": "2026-12-07T17:04:23+09:00"
+    },
+    {
+      "id": "curious-chalk-dots-en",
+      "slug": "curious-chalk-dots",
+      "title": "Why does pushed chalk leave dots?",
+      "language": "en",
+      "video": "curious-chalk-dots-en.mp4",
+      "caption": "curious-chalk-dots-en.txt",
+      "cover": "curious-chalk-dots-en-cover.jpg",
+      "video_sha256": "c4d1d1b028120c7f1c1146226443b8fe1bb4dd368b2b38f7dffe60ff03526b5c",
+      "caption_sha256": "df71e96f93c91ecf430a43bee9415b7c519408ceef5383511df3b650476f94cb",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-chalk-dots",
+      "slot": "A",
+      "scheduled_at": "2026-12-01T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "physics",
+        "keywords": [
+          "chalk dots",
+          "blackboard chalk",
+          "friction feedback"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#chalk",
+          "#friction",
+          "#mechanics"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-chalk-dots"
+      },
+      "creation_id": "18138227329768269",
+      "publish_requested_at": "2026-12-08T17:04:32.191708+09:00",
+      "media_id": "18051749285837608",
+      "permalink": "https://www.instagram.com/reel/DgriAdaJ5yM/",
+      "published_at": "2026-12-08T17:04:35+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
