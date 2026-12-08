@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-chalk-dots-ko",
-      "slug": "curious-chalk-dots",
-      "title": "분필을 밀면 왜 점선이 될까",
-      "language": "ko",
-      "video": "curious-chalk-dots-ko.mp4",
-      "caption": "curious-chalk-dots-ko.txt",
-      "cover": "curious-chalk-dots-ko-cover.jpg",
-      "video_sha256": "1deb3fa7e85f797e0ec8afa9bf4003754c10a7d4b8c561c026ad0153e490bced",
-      "caption_sha256": "1640e78002ed01171a1847fe622640dc35be60007c2145741a15f8de0f099516",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-chalk-dots",
-      "slot": "A",
-      "scheduled_at": "2026-12-01T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "physics",
-        "keywords": [
-          "분필 점선",
-          "칠판 분필",
-          "마찰력 되먹임"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#분필",
-          "#마찰력",
-          "#역학"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-chalk-dots"
-      },
-      "creation_id": "18168672535537390",
-      "publish_requested_at": "2026-12-08T17:03:36.761087+09:00",
-      "media_id": "17997079329116241"
-    },
-    {
       "id": "curious-bottle-flip-ko",
       "slug": "curious-bottle-flip",
       "title": "던진 물병은 왜 똑바로 설까",
@@ -6714,6 +6669,54 @@
       "permalink": "https://www.instagram.com/reel/Dgo9GarS2sI/",
       "published_at": "2026-12-07T17:03:43+09:00",
       "at": "2026-12-07T17:03:43+09:00"
+    },
+    {
+      "id": "curious-chalk-dots-ko",
+      "slug": "curious-chalk-dots",
+      "title": "분필을 밀면 왜 점선이 될까",
+      "language": "ko",
+      "video": "curious-chalk-dots-ko.mp4",
+      "caption": "curious-chalk-dots-ko.txt",
+      "cover": "curious-chalk-dots-ko-cover.jpg",
+      "video_sha256": "1deb3fa7e85f797e0ec8afa9bf4003754c10a7d4b8c561c026ad0153e490bced",
+      "caption_sha256": "1640e78002ed01171a1847fe622640dc35be60007c2145741a15f8de0f099516",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-chalk-dots",
+      "slot": "A",
+      "scheduled_at": "2026-12-01T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "physics",
+        "keywords": [
+          "분필 점선",
+          "칠판 분필",
+          "마찰력 되먹임"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#분필",
+          "#마찰력",
+          "#역학"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-chalk-dots"
+      },
+      "creation_id": "18168672535537390",
+      "publish_requested_at": "2026-12-08T17:03:36.761087+09:00",
+      "media_id": "17997079329116241",
+      "permalink": "https://www.instagram.com/reel/Dgrh6BigvcD/",
+      "published_at": "2026-12-08T17:03:39+09:00",
+      "at": "2026-12-08T17:03:39+09:00"
     }
   ],
   "cancelled_for_remake": [
