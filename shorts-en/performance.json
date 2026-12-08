@@ -3281,6 +3281,26 @@
       "total_interactions": 1,
       "shares_per_1000_reach": 0.0,
       "saves_per_1000_reach": 0.0
+    },
+    {
+      "item_id": "curious-stone-skipping-en",
+      "media_id": "18124185599102257",
+      "permalink": "https://www.instagram.com/reel/Dgo9MAgu7Tt/",
+      "topic_family": "fluid",
+      "window_hours": 24,
+      "actual_age_hours": 26.99,
+      "captured_at": "2026-12-08T11:03:46.193457+00:00",
+      "views": 141,
+      "reach": 123,
+      "average_watch_time_ms": 18466,
+      "total_watch_time_ms": 2308359,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 4,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 0.0
     }
   ]
 }
