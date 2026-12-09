@@ -45,7 +45,8 @@
         "controlled_change": "second_visible_result",
         "pair_id": "curious-bottle-flip"
       },
-      "creation_id": "18168826636537390"
+      "creation_id": "18168826636537390",
+      "publish_requested_at": "2026-12-09T17:03:50.330225+09:00"
     },
     {
       "id": "curious-acoustic-levitation-ko",
