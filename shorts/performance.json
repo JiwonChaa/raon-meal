@@ -3301,6 +3301,26 @@
       "total_interactions": 58,
       "shares_per_1000_reach": 26.316,
       "saves_per_1000_reach": 2.448
+    },
+    {
+      "item_id": "curious-chalk-dots-ko",
+      "media_id": "17997079329116241",
+      "permalink": "https://www.instagram.com/reel/Dgrh6BigvcD/",
+      "topic_family": "physics",
+      "window_hours": 24,
+      "actual_age_hours": 27.69,
+      "captured_at": "2026-12-09T11:45:02.702147+00:00",
+      "views": 2457,
+      "reach": 1782,
+      "average_watch_time_ms": 15293,
+      "total_watch_time_ms": 29195776,
+      "likes": 20,
+      "comments": 0,
+      "shares": 0,
+      "saved": 11,
+      "total_interactions": 31,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 6.173
     }
   ]
 }
