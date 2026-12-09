@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-bottle-flip-en",
-      "slug": "curious-bottle-flip",
-      "title": "Why does a flipped bottle land upright?",
-      "language": "en",
-      "video": "curious-bottle-flip-en.mp4",
-      "caption": "curious-bottle-flip-en.txt",
-      "cover": "curious-bottle-flip-en-cover.jpg",
-      "video_sha256": "91d58ebd3b5cb6b238394027cf0b96618df60c4520db124bce9939d406dd0897",
-      "caption_sha256": "5af0a8faf26091e64d08f0f97b63a3987113aa846c94f8b93650c5f36d1984d0",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-bottle-flip",
-      "slot": "A",
-      "scheduled_at": "2026-12-02T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "physics",
-        "keywords": [
-          "water bottle flip",
-          "conservation of angular momentum",
-          "moment of inertia"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#bottleflip",
-          "#angularmomentum",
-          "#momentofinertia"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-bottle-flip"
-      },
-      "creation_id": "18138408718768269",
-      "publish_requested_at": "2026-12-09T17:03:27.578006+09:00",
-      "media_id": "18083585252394927"
-    },
-    {
       "id": "curious-acoustic-levitation-en",
       "slug": "curious-acoustic-levitation",
       "title": "Holding objects up with sound",
@@ -5815,6 +5770,53 @@
       "media_id": "18051749285837608",
       "permalink": "https://www.instagram.com/reel/DgriAdaJ5yM/",
       "published_at": "2026-12-08T17:04:35+09:00"
+    },
+    {
+      "id": "curious-bottle-flip-en",
+      "slug": "curious-bottle-flip",
+      "title": "Why does a flipped bottle land upright?",
+      "language": "en",
+      "video": "curious-bottle-flip-en.mp4",
+      "caption": "curious-bottle-flip-en.txt",
+      "cover": "curious-bottle-flip-en-cover.jpg",
+      "video_sha256": "91d58ebd3b5cb6b238394027cf0b96618df60c4520db124bce9939d406dd0897",
+      "caption_sha256": "5af0a8faf26091e64d08f0f97b63a3987113aa846c94f8b93650c5f36d1984d0",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-bottle-flip",
+      "slot": "A",
+      "scheduled_at": "2026-12-02T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "physics",
+        "keywords": [
+          "water bottle flip",
+          "conservation of angular momentum",
+          "moment of inertia"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#bottleflip",
+          "#angularmomentum",
+          "#momentofinertia"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-bottle-flip"
+      },
+      "creation_id": "18138408718768269",
+      "publish_requested_at": "2026-12-09T17:03:27.578006+09:00",
+      "media_id": "18083585252394927",
+      "permalink": "https://www.instagram.com/reel/DguGqhmxKpc/",
+      "published_at": "2026-12-09T17:03:31+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
