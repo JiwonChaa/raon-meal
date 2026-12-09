@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-bottle-flip-ko",
-      "slug": "curious-bottle-flip",
-      "title": "던진 물병은 왜 똑바로 설까",
-      "language": "ko",
-      "video": "curious-bottle-flip-ko.mp4",
-      "caption": "curious-bottle-flip-ko.txt",
-      "cover": "curious-bottle-flip-ko-cover.jpg",
-      "video_sha256": "75efafabad4d915d128e567139a34681dcc8b81539723e16d26fceeaed0fe0cb",
-      "caption_sha256": "9f6f02e5f209563b7ff258cd22f828efde8d3964620223df2b9839b5a81df78a",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-bottle-flip",
-      "slot": "A",
-      "scheduled_at": "2026-12-02T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "physics",
-        "keywords": [
-          "물병 던지기",
-          "각운동량 보존",
-          "관성 모멘트"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#물병던지기",
-          "#각운동량",
-          "#관성모멘트"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-bottle-flip"
-      },
-      "creation_id": "18168826636537390",
-      "publish_requested_at": "2026-12-09T17:03:50.330225+09:00",
-      "media_id": "17996752431078057"
-    },
-    {
       "id": "curious-acoustic-levitation-ko",
       "slug": "curious-acoustic-levitation",
       "title": "소리로 물체를 띄운다",
@@ -6720,6 +6675,54 @@
       "permalink": "https://www.instagram.com/reel/Dgrh6BigvcD/",
       "published_at": "2026-12-08T17:03:39+09:00",
       "at": "2026-12-08T17:03:39+09:00"
+    },
+    {
+      "id": "curious-bottle-flip-ko",
+      "slug": "curious-bottle-flip",
+      "title": "던진 물병은 왜 똑바로 설까",
+      "language": "ko",
+      "video": "curious-bottle-flip-ko.mp4",
+      "caption": "curious-bottle-flip-ko.txt",
+      "cover": "curious-bottle-flip-ko-cover.jpg",
+      "video_sha256": "75efafabad4d915d128e567139a34681dcc8b81539723e16d26fceeaed0fe0cb",
+      "caption_sha256": "9f6f02e5f209563b7ff258cd22f828efde8d3964620223df2b9839b5a81df78a",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-bottle-flip",
+      "slot": "A",
+      "scheduled_at": "2026-12-02T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "physics",
+        "keywords": [
+          "물병 던지기",
+          "각운동량 보존",
+          "관성 모멘트"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#물병던지기",
+          "#각운동량",
+          "#관성모멘트"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-bottle-flip"
+      },
+      "creation_id": "18168826636537390",
+      "publish_requested_at": "2026-12-09T17:03:50.330225+09:00",
+      "media_id": "17996752431078057",
+      "permalink": "https://www.instagram.com/reel/DguGuNMhLKU/",
+      "published_at": "2026-12-09T17:03:53+09:00",
+      "at": "2026-12-09T17:03:53+09:00"
     }
   ],
   "cancelled_for_remake": [
