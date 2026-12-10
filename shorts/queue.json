@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-acoustic-levitation-ko",
-      "slug": "curious-acoustic-levitation",
-      "title": "소리로 물체를 띄운다",
-      "language": "ko",
-      "video": "curious-acoustic-levitation-ko.mp4",
-      "caption": "curious-acoustic-levitation-ko.txt",
-      "cover": "curious-acoustic-levitation-ko-cover.jpg",
-      "video_sha256": "c7b663040bace10844898e107ff3e8757582a3983b124e8b6b7190fe5759dcd6",
-      "caption_sha256": "8ddb4b534448694dd9ea04a7b62b4fe19b9306121b428b70a53500d48f930656",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-acoustic-levitation",
-      "slot": "A",
-      "scheduled_at": "2026-12-03T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "acoustics",
-        "keywords": [
-          "음향 부상",
-          "정상파",
-          "압력 마디"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#음향부상",
-          "#정상파",
-          "#초음파"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-acoustic-levitation"
-      },
-      "creation_id": "18168990214537390",
-      "publish_requested_at": "2026-12-10T17:04:33.672602+09:00",
-      "media_id": "17873189031663126"
-    },
-    {
       "id": "curious-brazil-nut-ko",
       "slug": "curious-brazil-nut",
       "title": "흔들면 큰 견과가 왜 위로 올까",
@@ -6726,6 +6681,54 @@
       "permalink": "https://www.instagram.com/reel/DguGuNMhLKU/",
       "published_at": "2026-12-09T17:03:53+09:00",
       "at": "2026-12-09T17:03:53+09:00"
+    },
+    {
+      "id": "curious-acoustic-levitation-ko",
+      "slug": "curious-acoustic-levitation",
+      "title": "소리로 물체를 띄운다",
+      "language": "ko",
+      "video": "curious-acoustic-levitation-ko.mp4",
+      "caption": "curious-acoustic-levitation-ko.txt",
+      "cover": "curious-acoustic-levitation-ko-cover.jpg",
+      "video_sha256": "c7b663040bace10844898e107ff3e8757582a3983b124e8b6b7190fe5759dcd6",
+      "caption_sha256": "8ddb4b534448694dd9ea04a7b62b4fe19b9306121b428b70a53500d48f930656",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-acoustic-levitation",
+      "slot": "A",
+      "scheduled_at": "2026-12-03T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "acoustics",
+        "keywords": [
+          "음향 부상",
+          "정상파",
+          "압력 마디"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#음향부상",
+          "#정상파",
+          "#초음파"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-acoustic-levitation"
+      },
+      "creation_id": "18168990214537390",
+      "publish_requested_at": "2026-12-10T17:04:33.672602+09:00",
+      "media_id": "17873189031663126",
+      "permalink": "https://www.instagram.com/reel/DgwrkKUh8Nt/",
+      "published_at": "2026-12-10T17:04:36+09:00",
+      "at": "2026-12-10T17:04:36+09:00"
     }
   ],
   "cancelled_for_remake": [
