@@ -3321,6 +3321,46 @@
       "total_interactions": 1,
       "shares_per_1000_reach": 0.0,
       "saves_per_1000_reach": 0.0
+    },
+    {
+      "item_id": "curious-stone-skipping-en",
+      "media_id": "18124185599102257",
+      "permalink": "https://www.instagram.com/reel/Dgo9MAgu7Tt/",
+      "topic_family": "fluid",
+      "window_hours": 72,
+      "actual_age_hours": 82.554,
+      "captured_at": "2026-12-10T18:37:36.662518+00:00",
+      "views": 144,
+      "reach": 126,
+      "average_watch_time_ms": 18247,
+      "total_watch_time_ms": 2317391,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 4,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 0.0
+    },
+    {
+      "item_id": "curious-bottle-flip-en",
+      "media_id": "18083585252394927",
+      "permalink": "https://www.instagram.com/reel/DguGqhmxKpc/",
+      "topic_family": "physics",
+      "window_hours": 24,
+      "actual_age_hours": 34.568,
+      "captured_at": "2026-12-10T18:37:36.662518+00:00",
+      "views": 124,
+      "reach": 107,
+      "average_watch_time_ms": 24844,
+      "total_watch_time_ms": 2658403,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 0.0
     }
   ]
 }
