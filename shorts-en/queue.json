@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-acoustic-levitation-en",
-      "slug": "curious-acoustic-levitation",
-      "title": "Holding objects up with sound",
-      "language": "en",
-      "video": "curious-acoustic-levitation-en.mp4",
-      "caption": "curious-acoustic-levitation-en.txt",
-      "cover": "curious-acoustic-levitation-en-cover.jpg",
-      "video_sha256": "0b2d7a96fca947fc9d710524f60215572850623f3953dfd3a8e995cfdcbb2f3b",
-      "caption_sha256": "261515c811a8726ea54067e58608c39644192869767665275cc6ea0c9f114439",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-acoustic-levitation",
-      "slot": "A",
-      "scheduled_at": "2026-12-03T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "acoustics",
-        "keywords": [
-          "acoustic levitation",
-          "standing waves",
-          "pressure nodes"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#acousticlevitation",
-          "#standingwaves",
-          "#ultrasound"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-acoustic-levitation"
-      },
-      "creation_id": "18138591268768269",
-      "publish_requested_at": "2026-12-10T17:04:08.897713+09:00",
-      "media_id": "18106946726385501"
-    },
-    {
       "id": "curious-brazil-nut-en",
       "slug": "curious-brazil-nut",
       "title": "Why do big nuts rise to the top?",
@@ -5820,6 +5775,53 @@
       "media_id": "18083585252394927",
       "permalink": "https://www.instagram.com/reel/DguGqhmxKpc/",
       "published_at": "2026-12-09T17:03:31+09:00"
+    },
+    {
+      "id": "curious-acoustic-levitation-en",
+      "slug": "curious-acoustic-levitation",
+      "title": "Holding objects up with sound",
+      "language": "en",
+      "video": "curious-acoustic-levitation-en.mp4",
+      "caption": "curious-acoustic-levitation-en.txt",
+      "cover": "curious-acoustic-levitation-en-cover.jpg",
+      "video_sha256": "0b2d7a96fca947fc9d710524f60215572850623f3953dfd3a8e995cfdcbb2f3b",
+      "caption_sha256": "261515c811a8726ea54067e58608c39644192869767665275cc6ea0c9f114439",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-acoustic-levitation",
+      "slot": "A",
+      "scheduled_at": "2026-12-03T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "acoustics",
+        "keywords": [
+          "acoustic levitation",
+          "standing waves",
+          "pressure nodes"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#acousticlevitation",
+          "#standingwaves",
+          "#ultrasound"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-acoustic-levitation"
+      },
+      "creation_id": "18138591268768269",
+      "publish_requested_at": "2026-12-10T17:04:08.897713+09:00",
+      "media_id": "18106946726385501",
+      "permalink": "https://www.instagram.com/reel/Dgwrjt-u_vb/",
+      "published_at": "2026-12-10T17:04:11+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
