@@ -3361,6 +3361,46 @@
       "total_interactions": 0,
       "shares_per_1000_reach": 0.0,
       "saves_per_1000_reach": 0.0
+    },
+    {
+      "item_id": "curious-chalk-dots-en",
+      "media_id": "18051749285837608",
+      "permalink": "https://www.instagram.com/reel/DgriAdaJ5yM/",
+      "topic_family": "physics",
+      "window_hours": 72,
+      "actual_age_hours": 74.911,
+      "captured_at": "2026-12-11T10:59:14.355653+00:00",
+      "views": 134,
+      "reach": 120,
+      "average_watch_time_ms": 19993,
+      "total_watch_time_ms": 2359178,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 0.0
+    },
+    {
+      "item_id": "curious-acoustic-levitation-en",
+      "media_id": "18106946726385501",
+      "permalink": "https://www.instagram.com/reel/Dgwrjt-u_vb/",
+      "topic_family": "acoustics",
+      "window_hours": 24,
+      "actual_age_hours": 26.918,
+      "captured_at": "2026-12-11T10:59:14.355653+00:00",
+      "views": 159,
+      "reach": 147,
+      "average_watch_time_ms": 11268,
+      "total_watch_time_ms": 1645133,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 2,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 6.803
     }
   ]
 }
