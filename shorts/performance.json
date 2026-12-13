@@ -3401,6 +3401,26 @@
       "total_interactions": 21,
       "shares_per_1000_reach": 4.243,
       "saves_per_1000_reach": 2.829
+    },
+    {
+      "item_id": "curious-acoustic-levitation-ko",
+      "media_id": "17873189031663126",
+      "permalink": "https://www.instagram.com/reel/DgwrkKUh8Nt/",
+      "topic_family": "acoustics",
+      "window_hours": 72,
+      "actual_age_hours": 77.571,
+      "captured_at": "2026-12-13T13:38:52.769174+00:00",
+      "views": 1923,
+      "reach": 1462,
+      "average_watch_time_ms": 8905,
+      "total_watch_time_ms": 13803029,
+      "likes": 12,
+      "comments": 0,
+      "shares": 6,
+      "saved": 4,
+      "total_interactions": 22,
+      "shares_per_1000_reach": 4.104,
+      "saves_per_1000_reach": 2.736
     }
   ]
 }
