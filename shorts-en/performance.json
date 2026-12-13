@@ -3401,6 +3401,26 @@
       "total_interactions": 2,
       "shares_per_1000_reach": 0.0,
       "saves_per_1000_reach": 6.803
+    },
+    {
+      "item_id": "curious-acoustic-levitation-en",
+      "media_id": "18106946726385501",
+      "permalink": "https://www.instagram.com/reel/Dgwrjt-u_vb/",
+      "topic_family": "acoustics",
+      "window_hours": 72,
+      "actual_age_hours": 77.579,
+      "captured_at": "2026-12-13T13:38:56.049094+00:00",
+      "views": 159,
+      "reach": 147,
+      "average_watch_time_ms": 11268,
+      "total_watch_time_ms": 1645133,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 2,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 6.803
     }
   ]
 }
