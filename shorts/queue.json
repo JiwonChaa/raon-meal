@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-brazil-nut-ko",
-      "slug": "curious-brazil-nut",
-      "title": "흔들면 큰 견과가 왜 위로 올까",
-      "language": "ko",
-      "video": "curious-brazil-nut-ko.mp4",
-      "caption": "curious-brazil-nut-ko.txt",
-      "cover": "curious-brazil-nut-ko-cover.jpg",
-      "video_sha256": "078917d0072b47130540a6f686fc4736394aaea27b9904bd72e964e9038176cd",
-      "caption_sha256": "3e6f43a476bd2aaf45975c0c87471ba8e07e2f44d6f1542a15000fd4192edaa8",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-brazil-nut",
-      "slot": "A",
-      "scheduled_at": "2026-12-04T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "granular",
-        "keywords": [
-          "브라질너트 효과",
-          "입자 대류",
-          "크기 분리"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#브라질너트효과",
-          "#입자대류",
-          "#크기분리"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-brazil-nut"
-      },
-      "creation_id": "18169726153537390",
-      "publish_requested_at": "2026-12-14T17:03:46.803530+09:00",
-      "media_id": "18127277228085144"
-    },
-    {
       "id": "curious-reverse-sprinkler-ko",
       "slug": "curious-reverse-sprinkler",
       "title": "물을 빨아들이면 어느 쪽으로 돌까",
@@ -6732,6 +6687,54 @@
       "permalink": "https://www.instagram.com/reel/DgwrkKUh8Nt/",
       "published_at": "2026-12-10T17:04:36+09:00",
       "at": "2026-12-10T17:04:36+09:00"
+    },
+    {
+      "id": "curious-brazil-nut-ko",
+      "slug": "curious-brazil-nut",
+      "title": "흔들면 큰 견과가 왜 위로 올까",
+      "language": "ko",
+      "video": "curious-brazil-nut-ko.mp4",
+      "caption": "curious-brazil-nut-ko.txt",
+      "cover": "curious-brazil-nut-ko-cover.jpg",
+      "video_sha256": "078917d0072b47130540a6f686fc4736394aaea27b9904bd72e964e9038176cd",
+      "caption_sha256": "3e6f43a476bd2aaf45975c0c87471ba8e07e2f44d6f1542a15000fd4192edaa8",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-brazil-nut",
+      "slot": "A",
+      "scheduled_at": "2026-12-04T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "granular",
+        "keywords": [
+          "브라질너트 효과",
+          "입자 대류",
+          "크기 분리"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#브라질너트효과",
+          "#입자대류",
+          "#크기분리"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-brazil-nut"
+      },
+      "creation_id": "18169726153537390",
+      "publish_requested_at": "2026-12-14T17:03:46.803530+09:00",
+      "media_id": "18127277228085144",
+      "permalink": "https://www.instagram.com/reel/Dg6-qNCtFfT/",
+      "published_at": "2026-12-14T17:03:50+09:00",
+      "at": "2026-12-14T17:03:50+09:00"
     }
   ],
   "cancelled_for_remake": [
