@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-brazil-nut-en",
-      "slug": "curious-brazil-nut",
-      "title": "Why do big nuts rise to the top?",
-      "language": "en",
-      "video": "curious-brazil-nut-en.mp4",
-      "caption": "curious-brazil-nut-en.txt",
-      "cover": "curious-brazil-nut-en-cover.jpg",
-      "video_sha256": "bd914dd6a75632552a0c74e548ea5c0db957890c95a32b8586b912cde2cccc4a",
-      "caption_sha256": "d4d96d7fa5dd7d2d21d4c913b89c1a2d257e0dfc5cae866d0cb5444506aa4d3d",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-brazil-nut",
-      "slot": "A",
-      "scheduled_at": "2026-12-04T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "granular",
-        "keywords": [
-          "Brazil nut effect",
-          "granular convection",
-          "size segregation"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#brazilnuteffect",
-          "#granularconvection",
-          "#sizesegregation"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-brazil-nut"
-      },
-      "creation_id": "18139412332768269",
-      "publish_requested_at": "2026-12-14T17:03:30.550953+09:00",
-      "media_id": "18022190882976955"
-    },
-    {
       "id": "curious-reverse-sprinkler-en",
       "slug": "curious-reverse-sprinkler",
       "title": "A sprinkler sucking water spins which way?",
@@ -5825,6 +5780,53 @@
       "media_id": "18106946726385501",
       "permalink": "https://www.instagram.com/reel/Dgwrjt-u_vb/",
       "published_at": "2026-12-10T17:04:11+09:00"
+    },
+    {
+      "id": "curious-brazil-nut-en",
+      "slug": "curious-brazil-nut",
+      "title": "Why do big nuts rise to the top?",
+      "language": "en",
+      "video": "curious-brazil-nut-en.mp4",
+      "caption": "curious-brazil-nut-en.txt",
+      "cover": "curious-brazil-nut-en-cover.jpg",
+      "video_sha256": "bd914dd6a75632552a0c74e548ea5c0db957890c95a32b8586b912cde2cccc4a",
+      "caption_sha256": "d4d96d7fa5dd7d2d21d4c913b89c1a2d257e0dfc5cae866d0cb5444506aa4d3d",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-brazil-nut",
+      "slot": "A",
+      "scheduled_at": "2026-12-04T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "granular",
+        "keywords": [
+          "Brazil nut effect",
+          "granular convection",
+          "size segregation"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#brazilnuteffect",
+          "#granularconvection",
+          "#sizesegregation"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-brazil-nut"
+      },
+      "creation_id": "18139412332768269",
+      "publish_requested_at": "2026-12-14T17:03:30.550953+09:00",
+      "media_id": "18022190882976955",
+      "permalink": "https://www.instagram.com/reel/Dg6-qPeB4cP/",
+      "published_at": "2026-12-14T17:03:32+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
