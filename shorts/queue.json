@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-reverse-sprinkler-ko",
-      "slug": "curious-reverse-sprinkler",
-      "title": "물을 빨아들이면 어느 쪽으로 돌까",
-      "language": "ko",
-      "video": "curious-reverse-sprinkler-ko.mp4",
-      "caption": "curious-reverse-sprinkler-ko.txt",
-      "cover": "curious-reverse-sprinkler-ko-cover.jpg",
-      "video_sha256": "fe05287e405a9c9f354363c5800ae71809f8a08e2397f94b298de41ad40b41bb",
-      "caption_sha256": "7d328114a580c66ddc3ca8b397b7d4e60becbfa98e695e35fb6ed80e3d13df49",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-reverse-sprinkler",
-      "slot": "A",
-      "scheduled_at": "2026-12-07T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "fluid",
-        "keywords": [
-          "파인만 스프링클러",
-          "스프링클러 회전 방향",
-          "원심 효과"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#스프링클러",
-          "#유체역학",
-          "#원심효과"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-reverse-sprinkler"
-      },
-      "creation_id": "18169871242537390",
-      "publish_requested_at": "2026-12-15T17:03:26.536194+09:00",
-      "media_id": "17931090054441360"
-    },
-    {
       "id": "curious-graphite-levitation-ko",
       "slug": "curious-graphite-levitation",
       "title": "빛으로 움직이는 공중부양 흑연",
@@ -6738,6 +6693,54 @@
       "permalink": "https://www.instagram.com/reel/Dg6-qNCtFfT/",
       "published_at": "2026-12-14T17:03:50+09:00",
       "at": "2026-12-14T17:03:50+09:00"
+    },
+    {
+      "id": "curious-reverse-sprinkler-ko",
+      "slug": "curious-reverse-sprinkler",
+      "title": "물을 빨아들이면 어느 쪽으로 돌까",
+      "language": "ko",
+      "video": "curious-reverse-sprinkler-ko.mp4",
+      "caption": "curious-reverse-sprinkler-ko.txt",
+      "cover": "curious-reverse-sprinkler-ko-cover.jpg",
+      "video_sha256": "fe05287e405a9c9f354363c5800ae71809f8a08e2397f94b298de41ad40b41bb",
+      "caption_sha256": "7d328114a580c66ddc3ca8b397b7d4e60becbfa98e695e35fb6ed80e3d13df49",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-reverse-sprinkler",
+      "slot": "A",
+      "scheduled_at": "2026-12-07T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "fluid",
+        "keywords": [
+          "파인만 스프링클러",
+          "스프링클러 회전 방향",
+          "원심 효과"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#스프링클러",
+          "#유체역학",
+          "#원심효과"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-reverse-sprinkler"
+      },
+      "creation_id": "18169871242537390",
+      "publish_requested_at": "2026-12-15T17:03:26.536194+09:00",
+      "media_id": "17931090054441360",
+      "permalink": "https://www.instagram.com/reel/Dg9jbw2hSGm/",
+      "published_at": "2026-12-15T17:03:29+09:00",
+      "at": "2026-12-15T17:03:29+09:00"
     }
   ],
   "cancelled_for_remake": [
