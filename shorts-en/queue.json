@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-reverse-sprinkler-en",
-      "slug": "curious-reverse-sprinkler",
-      "title": "A sprinkler sucking water spins which way?",
-      "language": "en",
-      "video": "curious-reverse-sprinkler-en.mp4",
-      "caption": "curious-reverse-sprinkler-en.txt",
-      "cover": "curious-reverse-sprinkler-en-cover.jpg",
-      "video_sha256": "c6c417f14ed3ebc65323b24720c0d59884893929117c9f42cd86be70d5488593",
-      "caption_sha256": "427a304abb25221549a3b72399a17d3984a5aa82ab641ca5d6076b83f4e7f8ad",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-reverse-sprinkler",
-      "slot": "A",
-      "scheduled_at": "2026-12-07T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "fluid",
-        "keywords": [
-          "reverse sprinkler",
-          "Feynman sprinkler",
-          "centrifugal effect"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#sprinkler",
-          "#fluiddynamics",
-          "#feynmansprinkler"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-reverse-sprinkler"
-      },
-      "creation_id": "18139589698768269",
-      "publish_requested_at": "2026-12-15T17:07:30.711472+09:00",
-      "media_id": "18127351300898967"
-    },
-    {
       "id": "curious-graphite-levitation-en",
       "slug": "curious-graphite-levitation",
       "title": "Floating graphite steered by light",
@@ -5830,6 +5785,53 @@
       "media_id": "18022190882976955",
       "permalink": "https://www.instagram.com/reel/Dg6-qPeB4cP/",
       "published_at": "2026-12-14T17:03:32+09:00"
+    },
+    {
+      "id": "curious-reverse-sprinkler-en",
+      "slug": "curious-reverse-sprinkler",
+      "title": "A sprinkler sucking water spins which way?",
+      "language": "en",
+      "video": "curious-reverse-sprinkler-en.mp4",
+      "caption": "curious-reverse-sprinkler-en.txt",
+      "cover": "curious-reverse-sprinkler-en-cover.jpg",
+      "video_sha256": "c6c417f14ed3ebc65323b24720c0d59884893929117c9f42cd86be70d5488593",
+      "caption_sha256": "427a304abb25221549a3b72399a17d3984a5aa82ab641ca5d6076b83f4e7f8ad",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-reverse-sprinkler",
+      "slot": "A",
+      "scheduled_at": "2026-12-07T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "fluid",
+        "keywords": [
+          "reverse sprinkler",
+          "Feynman sprinkler",
+          "centrifugal effect"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#sprinkler",
+          "#fluiddynamics",
+          "#feynmansprinkler"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-reverse-sprinkler"
+      },
+      "creation_id": "18139589698768269",
+      "publish_requested_at": "2026-12-15T17:07:30.711472+09:00",
+      "media_id": "18127351300898967",
+      "permalink": "https://www.instagram.com/reel/Dg9jcmzyCqp/",
+      "published_at": "2026-12-15T17:07:33+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
