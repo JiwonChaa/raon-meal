@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-graphite-levitation-ko",
-      "slug": "curious-graphite-levitation",
-      "title": "빛으로 움직이는 공중부양 흑연",
-      "language": "ko",
-      "video": "curious-graphite-levitation-ko.mp4",
-      "caption": "curious-graphite-levitation-ko.txt",
-      "cover": "curious-graphite-levitation-ko-cover.jpg",
-      "video_sha256": "6d5777830daf8ccfe3ca3c4648e9e9f37f82c32746641187f3a684770c94f0c3",
-      "caption_sha256": "8ea47e6f1e6898b137e51eedb2e166fad20c0c1d99d0ed6144aff255949bfa37",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-graphite-levitation",
-      "slot": "A",
-      "scheduled_at": "2026-12-08T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "electromagnetism",
-        "keywords": [
-          "흑연 자기 부상",
-          "반자성 물질",
-          "열분해 흑연"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#흑연",
-          "#반자성",
-          "#자기부상"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-graphite-levitation"
-      },
-      "creation_id": "18170027128537390",
-      "publish_requested_at": "2026-12-16T17:04:25.556622+09:00",
-      "media_id": "17975096804961761"
-    },
-    {
       "id": "curious-stacked-ball-drop-ko",
       "slug": "curious-stacked-ball-drop",
       "title": "작은 공은 왜 이렇게 높이 튈까",
@@ -6744,6 +6699,54 @@
       "permalink": "https://www.instagram.com/reel/Dg9jbw2hSGm/",
       "published_at": "2026-12-15T17:03:29+09:00",
       "at": "2026-12-15T17:03:29+09:00"
+    },
+    {
+      "id": "curious-graphite-levitation-ko",
+      "slug": "curious-graphite-levitation",
+      "title": "빛으로 움직이는 공중부양 흑연",
+      "language": "ko",
+      "video": "curious-graphite-levitation-ko.mp4",
+      "caption": "curious-graphite-levitation-ko.txt",
+      "cover": "curious-graphite-levitation-ko-cover.jpg",
+      "video_sha256": "6d5777830daf8ccfe3ca3c4648e9e9f37f82c32746641187f3a684770c94f0c3",
+      "caption_sha256": "8ea47e6f1e6898b137e51eedb2e166fad20c0c1d99d0ed6144aff255949bfa37",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-graphite-levitation",
+      "slot": "A",
+      "scheduled_at": "2026-12-08T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "electromagnetism",
+        "keywords": [
+          "흑연 자기 부상",
+          "반자성 물질",
+          "열분해 흑연"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#흑연",
+          "#반자성",
+          "#자기부상"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-graphite-levitation"
+      },
+      "creation_id": "18170027128537390",
+      "publish_requested_at": "2026-12-16T17:04:25.556622+09:00",
+      "media_id": "17975096804961761",
+      "permalink": "https://www.instagram.com/reel/DhAIWwlReLk/",
+      "published_at": "2026-12-16T17:04:29+09:00",
+      "at": "2026-12-16T17:04:29+09:00"
     }
   ],
   "cancelled_for_remake": [
