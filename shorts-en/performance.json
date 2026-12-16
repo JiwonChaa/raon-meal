@@ -3421,6 +3421,26 @@
       "total_interactions": 2,
       "shares_per_1000_reach": 0.0,
       "saves_per_1000_reach": 6.803
+    },
+    {
+      "item_id": "curious-reverse-sprinkler-en",
+      "media_id": "18127351300898967",
+      "permalink": "https://www.instagram.com/reel/Dg9jcmzyCqp/",
+      "topic_family": "fluid",
+      "window_hours": 24,
+      "actual_age_hours": 27.737,
+      "captured_at": "2026-12-16T11:51:45.557841+00:00",
+      "views": 1657,
+      "reach": 1388,
+      "average_watch_time_ms": 26200,
+      "total_watch_time_ms": 38409216,
+      "likes": 22,
+      "comments": 3,
+      "shares": 2,
+      "saved": 1,
+      "total_interactions": 28,
+      "shares_per_1000_reach": 1.441,
+      "saves_per_1000_reach": 0.72
     }
   ]
 }
