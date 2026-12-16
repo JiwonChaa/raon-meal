@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-graphite-levitation-en",
-      "slug": "curious-graphite-levitation",
-      "title": "Floating graphite steered by light",
-      "language": "en",
-      "video": "curious-graphite-levitation-en.mp4",
-      "caption": "curious-graphite-levitation-en.txt",
-      "cover": "curious-graphite-levitation-en-cover.jpg",
-      "video_sha256": "bf90ea74908ab8da75cb46d1d805d583189b603865d13fe2390a704b71309a0d",
-      "caption_sha256": "031a56008bd4b31a6bb6c3026622c894d9ee12dabe802fccada83a14ae25b0e1",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-graphite-levitation",
-      "slot": "A",
-      "scheduled_at": "2026-12-08T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "electromagnetism",
-        "keywords": [
-          "levitating graphite",
-          "diamagnetic levitation",
-          "pyrolytic graphite"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#graphite",
-          "#diamagnetism",
-          "#levitation"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-graphite-levitation"
-      },
-      "creation_id": "18139775035768269",
-      "publish_requested_at": "2026-12-16T17:03:41.565702+09:00",
-      "media_id": "18199536868396139"
-    },
-    {
       "id": "curious-stacked-ball-drop-en",
       "slug": "curious-stacked-ball-drop",
       "title": "Why does the small ball fly so high?",
@@ -5835,6 +5790,53 @@
       "media_id": "18127351300898967",
       "permalink": "https://www.instagram.com/reel/Dg9jcmzyCqp/",
       "published_at": "2026-12-15T17:07:33+09:00"
+    },
+    {
+      "id": "curious-graphite-levitation-en",
+      "slug": "curious-graphite-levitation",
+      "title": "Floating graphite steered by light",
+      "language": "en",
+      "video": "curious-graphite-levitation-en.mp4",
+      "caption": "curious-graphite-levitation-en.txt",
+      "cover": "curious-graphite-levitation-en-cover.jpg",
+      "video_sha256": "bf90ea74908ab8da75cb46d1d805d583189b603865d13fe2390a704b71309a0d",
+      "caption_sha256": "031a56008bd4b31a6bb6c3026622c894d9ee12dabe802fccada83a14ae25b0e1",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-graphite-levitation",
+      "slot": "A",
+      "scheduled_at": "2026-12-08T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "electromagnetism",
+        "keywords": [
+          "levitating graphite",
+          "diamagnetic levitation",
+          "pyrolytic graphite"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#graphite",
+          "#diamagnetism",
+          "#levitation"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-graphite-levitation"
+      },
+      "creation_id": "18139775035768269",
+      "publish_requested_at": "2026-12-16T17:03:41.565702+09:00",
+      "media_id": "18199536868396139",
+      "permalink": "https://www.instagram.com/reel/DhAIRl-BPAp/",
+      "published_at": "2026-12-16T17:03:43+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
