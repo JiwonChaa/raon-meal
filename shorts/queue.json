@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-stacked-ball-drop-ko",
-      "slug": "curious-stacked-ball-drop",
-      "title": "작은 공은 왜 이렇게 높이 튈까",
-      "language": "ko",
-      "video": "curious-stacked-ball-drop-ko.mp4",
-      "caption": "curious-stacked-ball-drop-ko.txt",
-      "cover": "curious-stacked-ball-drop-ko-cover.jpg",
-      "video_sha256": "1884eed1572a5038668938b1eb225714d03e25440c896891b08b2903184ed22b",
-      "caption_sha256": "0a4e43d0c4cbb448e651fdd5a184a85d48234633f6303858ea7c09a79e732ea9",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-stacked-ball-drop",
-      "slot": "A",
-      "scheduled_at": "2026-12-09T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "physics",
-        "keywords": [
-          "농구공 테니스공 실험",
-          "탄성 충돌",
-          "속력 증폭"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#탄성충돌",
-          "#운동량",
-          "#속력증폭"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-stacked-ball-drop"
-      },
-      "creation_id": "18170168554537390",
-      "publish_requested_at": "2026-12-17T17:03:35.882774+09:00",
-      "media_id": "17890534422503964"
-    },
-    {
       "id": "curious-coffee-ring-ko",
       "slug": "curious-coffee-ring",
       "title": "커피 자국은 왜 테두리만 진할까",
@@ -6750,6 +6705,54 @@
       "permalink": "https://www.instagram.com/reel/DhAIWwlReLk/",
       "published_at": "2026-12-16T17:04:29+09:00",
       "at": "2026-12-16T17:04:29+09:00"
+    },
+    {
+      "id": "curious-stacked-ball-drop-ko",
+      "slug": "curious-stacked-ball-drop",
+      "title": "작은 공은 왜 이렇게 높이 튈까",
+      "language": "ko",
+      "video": "curious-stacked-ball-drop-ko.mp4",
+      "caption": "curious-stacked-ball-drop-ko.txt",
+      "cover": "curious-stacked-ball-drop-ko-cover.jpg",
+      "video_sha256": "1884eed1572a5038668938b1eb225714d03e25440c896891b08b2903184ed22b",
+      "caption_sha256": "0a4e43d0c4cbb448e651fdd5a184a85d48234633f6303858ea7c09a79e732ea9",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-stacked-ball-drop",
+      "slot": "A",
+      "scheduled_at": "2026-12-09T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "physics",
+        "keywords": [
+          "농구공 테니스공 실험",
+          "탄성 충돌",
+          "속력 증폭"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#탄성충돌",
+          "#운동량",
+          "#속력증폭"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-stacked-ball-drop"
+      },
+      "creation_id": "18170168554537390",
+      "publish_requested_at": "2026-12-17T17:03:35.882774+09:00",
+      "media_id": "17890534422503964",
+      "permalink": "https://www.instagram.com/reel/DhCtDxzM4lL/",
+      "published_at": "2026-12-17T17:03:39+09:00",
+      "at": "2026-12-17T17:03:39+09:00"
     }
   ],
   "cancelled_for_remake": [
