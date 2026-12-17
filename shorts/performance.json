@@ -3441,6 +3441,46 @@
       "total_interactions": 32,
       "shares_per_1000_reach": 3.067,
       "saves_per_1000_reach": 5.521
+    },
+    {
+      "item_id": "curious-brazil-nut-ko",
+      "media_id": "18127277228085144",
+      "permalink": "https://www.instagram.com/reel/Dg6-qNCtFfT/",
+      "topic_family": "granular",
+      "window_hours": 72,
+      "actual_age_hours": 74.081,
+      "captured_at": "2026-12-17T10:08:40.939002+00:00",
+      "views": 2154,
+      "reach": 1668,
+      "average_watch_time_ms": 12734,
+      "total_watch_time_ms": 22055560,
+      "likes": 18,
+      "comments": 0,
+      "shares": 5,
+      "saved": 3,
+      "total_interactions": 26,
+      "shares_per_1000_reach": 2.998,
+      "saves_per_1000_reach": 1.799
+    },
+    {
+      "item_id": "curious-graphite-levitation-ko",
+      "media_id": "17975096804961761",
+      "permalink": "https://www.instagram.com/reel/DhAIWwlReLk/",
+      "topic_family": "electromagnetism",
+      "window_hours": 24,
+      "actual_age_hours": 26.07,
+      "captured_at": "2026-12-17T10:08:40.939002+00:00",
+      "views": 1838,
+      "reach": 1503,
+      "average_watch_time_ms": 9812,
+      "total_watch_time_ms": 14660138,
+      "likes": 18,
+      "comments": 0,
+      "shares": 3,
+      "saved": 9,
+      "total_interactions": 30,
+      "shares_per_1000_reach": 1.996,
+      "saves_per_1000_reach": 5.988
     }
   ]
 }
