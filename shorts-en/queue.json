@@ -8,6 +8,48 @@
   "paused": false,
   "queue": [
     {
+      "id": "news-baker-seed42-en",
+      "slug": "news-baker-seed42",
+      "title": "How seed 42 numbers were spotted in a Nobel lab paper",
+      "language": "en",
+      "video": "news-baker-seed42-en.mp4",
+      "caption": "news-baker-seed42-en.txt",
+      "cover": "news-baker-seed42-en-cover.jpg",
+      "video_sha256": "3db7389f0273bd52176bc32fa45bf8784172db6dcaa7457f4987194247ba0d19",
+      "caption_sha256": "2c45d34e677b410a7e0103ffbcc016172dc89782b9f98961e396d8f94b922dd6",
+      "reviewed": true,
+      "status": "pending",
+      "approval": "User asked on 2026-12-17 to post the English version through the 17:00 KST queue (Korean version was posted directly).",
+      "human_listening_approved": false,
+      "pair_id": "news-baker-seed42",
+      "slot": "A",
+      "scheduled_at": "2026-12-17T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "science-news",
+        "keywords": [
+          "David Baker",
+          "random number generator",
+          "seed 42"
+        ],
+        "hashtags": [
+          "#ScienceNews",
+          "#ResearchIntegrity",
+          "#NobelPrize",
+          "#RandomNumbers",
+          "#DavidBaker"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "news-baker-seed42"
+      }
+    },
+    {
       "id": "curious-stacked-ball-drop-en",
       "slug": "curious-stacked-ball-drop",
       "title": "Why does the small ball fly so high?",

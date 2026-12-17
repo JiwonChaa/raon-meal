@@ -1,0 +1,9 @@
+Particle sizes in a paper from Nobel laureate David Baker's lab match the output of a random number generator run with seed 42. Here's how anyone can check that from the numbers alone.
+
+A pseudorandom number generator repeats a fixed calculation, and the seed sets where it starts. Give NumPy the same seed and the same calls, and you get the same sequence on any computer. Changing the mean and standard deviation only stretches and shifts that sequence, so you can rebuild it and line it up against the raw data. In an independent reproduction, 145 of 150 sizes in one design matched down to the integer.
+
+Blacklight Science scanned raw data from over a million papers and flagged 500 like this. It says it doesn't judge intent. Baker apologized, his lab remeasured the particles from 67 micrographs, and how the numbers got into the paper is still under investigation. Claims about two other papers from the same lab haven't been verified.
+
+Sources: Blacklight Science report, Institute for Protein Design statements (Dec 12 and 14), LessWrong reproduction, STAT News. Narration is a synthetic voice.
+
+#ScienceNews #ResearchIntegrity #NobelPrize #RandomNumbers #DavidBaker
