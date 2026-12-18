@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-coffee-ring-ko",
-      "slug": "curious-coffee-ring",
-      "title": "커피 자국은 왜 테두리만 진할까",
-      "language": "ko",
-      "video": "curious-coffee-ring-ko.mp4",
-      "caption": "curious-coffee-ring-ko.txt",
-      "cover": "curious-coffee-ring-ko-cover.jpg",
-      "video_sha256": "650c9fa023c5e13aa7e6aec782b721be3759cfb63bfea755ff82600029c5e410",
-      "caption_sha256": "1475144c61f73d896c37b16149152187f138346b3b118d047e744cc71f6f4614",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-coffee-ring",
-      "slot": "A",
-      "scheduled_at": "2026-12-10T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "fluid",
-        "keywords": [
-          "커피 얼룩",
-          "커피링 효과",
-          "접촉선 고정"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#커피링",
-          "#증발",
-          "#유체역학"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-coffee-ring"
-      },
-      "creation_id": "18170384578537390",
-      "publish_requested_at": "2026-12-18T23:58:06.027121+09:00",
-      "media_id": "18032529740930654"
-    },
-    {
       "id": "curious-ferrofluid-spikes-ko",
       "slug": "curious-ferrofluid-spikes",
       "title": "자석을 대면 액체에 가시가 솟는다",
@@ -6756,6 +6711,54 @@
       "permalink": "https://www.instagram.com/reel/DhCtDxzM4lL/",
       "published_at": "2026-12-17T17:03:39+09:00",
       "at": "2026-12-17T17:03:39+09:00"
+    },
+    {
+      "id": "curious-coffee-ring-ko",
+      "slug": "curious-coffee-ring",
+      "title": "커피 자국은 왜 테두리만 진할까",
+      "language": "ko",
+      "video": "curious-coffee-ring-ko.mp4",
+      "caption": "curious-coffee-ring-ko.txt",
+      "cover": "curious-coffee-ring-ko-cover.jpg",
+      "video_sha256": "650c9fa023c5e13aa7e6aec782b721be3759cfb63bfea755ff82600029c5e410",
+      "caption_sha256": "1475144c61f73d896c37b16149152187f138346b3b118d047e744cc71f6f4614",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-coffee-ring",
+      "slot": "A",
+      "scheduled_at": "2026-12-10T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "fluid",
+        "keywords": [
+          "커피 얼룩",
+          "커피링 효과",
+          "접촉선 고정"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#커피링",
+          "#증발",
+          "#유체역학"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-coffee-ring"
+      },
+      "creation_id": "18170384578537390",
+      "publish_requested_at": "2026-12-18T23:58:06.027121+09:00",
+      "media_id": "18032529740930654",
+      "permalink": "https://www.instagram.com/reel/DhGBRX_h6JY/",
+      "published_at": "2026-12-18T23:58:08+09:00",
+      "at": "2026-12-18T23:58:08+09:00"
     }
   ],
   "cancelled_for_remake": [
