@@ -3481,6 +3481,46 @@
       "total_interactions": 30,
       "shares_per_1000_reach": 1.996,
       "saves_per_1000_reach": 5.988
+    },
+    {
+      "item_id": "curious-reverse-sprinkler-ko",
+      "media_id": "17931090054441360",
+      "permalink": "https://www.instagram.com/reel/Dg9jbw2hSGm/",
+      "topic_family": "fluid",
+      "window_hours": 72,
+      "actual_age_hours": 76.985,
+      "captured_at": "2026-12-18T13:02:36.334268+00:00",
+      "views": 2443,
+      "reach": 1760,
+      "average_watch_time_ms": 16989,
+      "total_watch_time_ms": 31480778,
+      "likes": 19,
+      "comments": 0,
+      "shares": 5,
+      "saved": 10,
+      "total_interactions": 34,
+      "shares_per_1000_reach": 2.841,
+      "saves_per_1000_reach": 5.682
+    },
+    {
+      "item_id": "curious-stacked-ball-drop-ko",
+      "media_id": "17890534422503964",
+      "permalink": "https://www.instagram.com/reel/DhCtDxzM4lL/",
+      "topic_family": "physics",
+      "window_hours": 24,
+      "actual_age_hours": 28.983,
+      "captured_at": "2026-12-18T13:02:36.334268+00:00",
+      "views": 1833,
+      "reach": 1491,
+      "average_watch_time_ms": 14546,
+      "total_watch_time_ms": 21877369,
+      "likes": 14,
+      "comments": 0,
+      "shares": 5,
+      "saved": 3,
+      "total_interactions": 23,
+      "shares_per_1000_reach": 3.353,
+      "saves_per_1000_reach": 2.012
     }
   ]
 }
