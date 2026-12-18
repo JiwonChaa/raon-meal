@@ -3481,6 +3481,46 @@
       "total_interactions": 6,
       "shares_per_1000_reach": 0.0,
       "saves_per_1000_reach": 5.747
+    },
+    {
+      "item_id": "curious-reverse-sprinkler-en",
+      "media_id": "18127351300898967",
+      "permalink": "https://www.instagram.com/reel/Dg9jcmzyCqp/",
+      "topic_family": "fluid",
+      "window_hours": 72,
+      "actual_age_hours": 76.919,
+      "captured_at": "2026-12-18T13:02:40.443465+00:00",
+      "views": 1659,
+      "reach": 1390,
+      "average_watch_time_ms": 26167,
+      "total_watch_time_ms": 38414361,
+      "likes": 22,
+      "comments": 3,
+      "shares": 2,
+      "saved": 1,
+      "total_interactions": 28,
+      "shares_per_1000_reach": 1.439,
+      "saves_per_1000_reach": 0.719
+    },
+    {
+      "item_id": "news-baker-seed42-en",
+      "media_id": "18148258393587877",
+      "permalink": "https://www.instagram.com/reel/DhCtEmqPd4W/",
+      "topic_family": "science-news",
+      "window_hours": 24,
+      "actual_age_hours": 28.966,
+      "captured_at": "2026-12-18T13:02:40.443465+00:00",
+      "views": 7,
+      "reach": 4,
+      "average_watch_time_ms": 9074,
+      "total_watch_time_ms": 45371,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 0.0
     }
   ]
 }
