@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-stacked-ball-drop-en",
-      "slug": "curious-stacked-ball-drop",
-      "title": "Why does the small ball fly so high?",
-      "language": "en",
-      "video": "curious-stacked-ball-drop-en.mp4",
-      "caption": "curious-stacked-ball-drop-en.txt",
-      "cover": "curious-stacked-ball-drop-en-cover.jpg",
-      "video_sha256": "5ebb5bb5a3e2eea18586933ee1ed1839b6901d6b3e721b4a6025f14c95367578",
-      "caption_sha256": "5a61ec5973d43d350e37a913ecc60c1f564f9324ca21c3d6783e6b7844b94366",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-stacked-ball-drop",
-      "slot": "A",
-      "scheduled_at": "2026-12-09T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "physics",
-        "keywords": [
-          "two ball drop",
-          "elastic collision",
-          "velocity amplification"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#elasticcollision",
-          "#momentum",
-          "#bouncingballs"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-stacked-ball-drop"
-      },
-      "creation_id": "18140186995768269",
-      "publish_requested_at": "2026-12-18T23:59:48.387114+09:00",
-      "media_id": "18084579959734527"
-    },
-    {
       "id": "curious-coffee-ring-en",
       "slug": "curious-coffee-ring",
       "title": "Why do coffee stains form rings?",
@@ -5887,6 +5842,53 @@
       "media_id": "18148258393587877",
       "permalink": "https://www.instagram.com/reel/DhCtEmqPd4W/",
       "published_at": "2026-12-17T17:04:44+09:00"
+    },
+    {
+      "id": "curious-stacked-ball-drop-en",
+      "slug": "curious-stacked-ball-drop",
+      "title": "Why does the small ball fly so high?",
+      "language": "en",
+      "video": "curious-stacked-ball-drop-en.mp4",
+      "caption": "curious-stacked-ball-drop-en.txt",
+      "cover": "curious-stacked-ball-drop-en-cover.jpg",
+      "video_sha256": "5ebb5bb5a3e2eea18586933ee1ed1839b6901d6b3e721b4a6025f14c95367578",
+      "caption_sha256": "5a61ec5973d43d350e37a913ecc60c1f564f9324ca21c3d6783e6b7844b94366",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-stacked-ball-drop",
+      "slot": "A",
+      "scheduled_at": "2026-12-09T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "physics",
+        "keywords": [
+          "two ball drop",
+          "elastic collision",
+          "velocity amplification"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#elasticcollision",
+          "#momentum",
+          "#bouncingballs"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-stacked-ball-drop"
+      },
+      "creation_id": "18140186995768269",
+      "publish_requested_at": "2026-12-18T23:59:48.387114+09:00",
+      "media_id": "18084579959734527",
+      "permalink": "https://www.instagram.com/reel/DhGBcFIAxy8/",
+      "published_at": "2026-12-18T23:59:54+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
