@@ -3521,6 +3521,26 @@
       "total_interactions": 23,
       "shares_per_1000_reach": 3.353,
       "saves_per_1000_reach": 2.012
+    },
+    {
+      "item_id": "curious-graphite-levitation-ko",
+      "media_id": "17975096804961761",
+      "permalink": "https://www.instagram.com/reel/DhAIWwlReLk/",
+      "topic_family": "electromagnetism",
+      "window_hours": 72,
+      "actual_age_hours": 73.393,
+      "captured_at": "2026-12-19T09:28:02.640284+00:00",
+      "views": 1941,
+      "reach": 1578,
+      "average_watch_time_ms": 9557,
+      "total_watch_time_ms": 15053137,
+      "likes": 19,
+      "comments": 0,
+      "shares": 3,
+      "saved": 9,
+      "total_interactions": 31,
+      "shares_per_1000_reach": 1.901,
+      "saves_per_1000_reach": 5.703
     }
   ]
 }
