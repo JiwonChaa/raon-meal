@@ -3541,6 +3541,26 @@
       "total_interactions": 31,
       "shares_per_1000_reach": 1.901,
       "saves_per_1000_reach": 5.703
+    },
+    {
+      "item_id": "curious-coffee-ring-ko",
+      "media_id": "18032529740930654",
+      "permalink": "https://www.instagram.com/reel/DhGBRX_h6JY/",
+      "topic_family": "fluid",
+      "window_hours": 24,
+      "actual_age_hours": 26.262,
+      "captured_at": "2026-12-19T17:13:51.016005+00:00",
+      "views": 2290,
+      "reach": 1700,
+      "average_watch_time_ms": 14004,
+      "total_watch_time_ms": 25011291,
+      "likes": 23,
+      "comments": 0,
+      "shares": 1,
+      "saved": 7,
+      "total_interactions": 32,
+      "shares_per_1000_reach": 0.588,
+      "saves_per_1000_reach": 4.118
     }
   ]
 }
