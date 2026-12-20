@@ -3561,6 +3561,26 @@
       "total_interactions": 32,
       "shares_per_1000_reach": 0.588,
       "saves_per_1000_reach": 4.118
+    },
+    {
+      "item_id": "curious-stacked-ball-drop-ko",
+      "media_id": "17890534422503964",
+      "permalink": "https://www.instagram.com/reel/DhCtDxzM4lL/",
+      "topic_family": "physics",
+      "window_hours": 72,
+      "actual_age_hours": 76.599,
+      "captured_at": "2026-12-20T12:39:34.330068+00:00",
+      "views": 1952,
+      "reach": 1567,
+      "average_watch_time_ms": 14242,
+      "total_watch_time_ms": 22546342,
+      "likes": 15,
+      "comments": 0,
+      "shares": 5,
+      "saved": 3,
+      "total_interactions": 24,
+      "shares_per_1000_reach": 3.191,
+      "saves_per_1000_reach": 1.914
     }
   ]
 }
