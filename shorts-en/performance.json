@@ -3561,6 +3561,26 @@
       "total_interactions": 36,
       "shares_per_1000_reach": 0.0,
       "saves_per_1000_reach": 2.959
+    },
+    {
+      "item_id": "news-baker-seed42-en",
+      "media_id": "18148258393587877",
+      "permalink": "https://www.instagram.com/reel/DhCtEmqPd4W/",
+      "topic_family": "science-news",
+      "window_hours": 72,
+      "actual_age_hours": 76.582,
+      "captured_at": "2026-12-20T12:39:37.617239+00:00",
+      "views": 8,
+      "reach": 5,
+      "average_watch_time_ms": 8063,
+      "total_watch_time_ms": 48379,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 0.0
     }
   ]
 }
