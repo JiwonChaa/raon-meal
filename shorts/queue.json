@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-ferrofluid-spikes-ko",
-      "slug": "curious-ferrofluid-spikes",
-      "title": "자석을 대면 액체에 가시가 솟는다",
-      "language": "ko",
-      "video": "curious-ferrofluid-spikes-ko.mp4",
-      "caption": "curious-ferrofluid-spikes-ko.txt",
-      "cover": "curious-ferrofluid-spikes-ko-cover.jpg",
-      "video_sha256": "2c51164464f3e8f91e7424807be99bfd514c6ea6039f727bb2811992e3139c48",
-      "caption_sha256": "e5de101976bc0368017f7dfe46bbdd1ba958a1bac10f5623ad5168e0aa343e86",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-ferrofluid-spikes",
-      "slot": "A",
-      "scheduled_at": "2026-12-11T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "electromagnetism",
-        "keywords": [
-          "자성 유체",
-          "자기장",
-          "표면 장력"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#자성유체",
-          "#자기장",
-          "#표면장력"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-ferrofluid-spikes"
-      },
-      "creation_id": "18170833690537390",
-      "publish_requested_at": "2026-12-21T17:04:17.038994+09:00",
-      "media_id": "18028243643716264"
-    },
-    {
       "id": "curious-domino-amplifier-ko",
       "slug": "curious-domino-amplifier",
       "title": "작은 도미노가 거대한 도미노를 넘긴다",
@@ -6762,6 +6717,54 @@
       "permalink": "https://www.instagram.com/reel/DhGBRX_h6JY/",
       "published_at": "2026-12-18T23:58:08+09:00",
       "at": "2026-12-18T23:58:08+09:00"
+    },
+    {
+      "id": "curious-ferrofluid-spikes-ko",
+      "slug": "curious-ferrofluid-spikes",
+      "title": "자석을 대면 액체에 가시가 솟는다",
+      "language": "ko",
+      "video": "curious-ferrofluid-spikes-ko.mp4",
+      "caption": "curious-ferrofluid-spikes-ko.txt",
+      "cover": "curious-ferrofluid-spikes-ko-cover.jpg",
+      "video_sha256": "2c51164464f3e8f91e7424807be99bfd514c6ea6039f727bb2811992e3139c48",
+      "caption_sha256": "e5de101976bc0368017f7dfe46bbdd1ba958a1bac10f5623ad5168e0aa343e86",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-ferrofluid-spikes",
+      "slot": "A",
+      "scheduled_at": "2026-12-11T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "electromagnetism",
+        "keywords": [
+          "자성 유체",
+          "자기장",
+          "표면 장력"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#자성유체",
+          "#자기장",
+          "#표면장력"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-ferrofluid-spikes"
+      },
+      "creation_id": "18170833690537390",
+      "publish_requested_at": "2026-12-21T17:04:17.038994+09:00",
+      "media_id": "18028243643716264",
+      "permalink": "https://www.instagram.com/reel/DhNAUSLhthi/",
+      "published_at": "2026-12-21T17:04:19+09:00",
+      "at": "2026-12-21T17:04:19+09:00"
     }
   ],
   "cancelled_for_remake": [
