@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-coffee-ring-en",
-      "slug": "curious-coffee-ring",
-      "title": "Why do coffee stains form rings?",
-      "language": "en",
-      "video": "curious-coffee-ring-en.mp4",
-      "caption": "curious-coffee-ring-en.txt",
-      "cover": "curious-coffee-ring-en-cover.jpg",
-      "video_sha256": "bdb875c3d0706703dd44ddca54cc22a05f398330524d4ffab7fcfc2d46ba35fd",
-      "caption_sha256": "73957a474bb38b7f43a8a302e1303c51454e518103376ab9b0788e569cb1867e",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-coffee-ring",
-      "slot": "A",
-      "scheduled_at": "2026-12-10T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "fluid",
-        "keywords": [
-          "coffee stain",
-          "coffee ring effect",
-          "capillary flow"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#coffeering",
-          "#evaporation",
-          "#fluiddynamics"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-coffee-ring"
-      },
-      "creation_id": "18140743447768269",
-      "publish_requested_at": "2026-12-21T17:05:31.821524+09:00",
-      "media_id": "18138903820706936"
-    },
-    {
       "id": "curious-ferrofluid-spikes-en",
       "slug": "curious-ferrofluid-spikes",
       "title": "A magnet raises spikes in a liquid",
@@ -5892,6 +5847,53 @@
       "media_id": "18084579959734527",
       "permalink": "https://www.instagram.com/reel/DhGBcFIAxy8/",
       "published_at": "2026-12-18T23:59:54+09:00"
+    },
+    {
+      "id": "curious-coffee-ring-en",
+      "slug": "curious-coffee-ring",
+      "title": "Why do coffee stains form rings?",
+      "language": "en",
+      "video": "curious-coffee-ring-en.mp4",
+      "caption": "curious-coffee-ring-en.txt",
+      "cover": "curious-coffee-ring-en-cover.jpg",
+      "video_sha256": "bdb875c3d0706703dd44ddca54cc22a05f398330524d4ffab7fcfc2d46ba35fd",
+      "caption_sha256": "73957a474bb38b7f43a8a302e1303c51454e518103376ab9b0788e569cb1867e",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-coffee-ring",
+      "slot": "A",
+      "scheduled_at": "2026-12-10T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "fluid",
+        "keywords": [
+          "coffee stain",
+          "coffee ring effect",
+          "capillary flow"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#coffeering",
+          "#evaporation",
+          "#fluiddynamics"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-coffee-ring"
+      },
+      "creation_id": "18140743447768269",
+      "publish_requested_at": "2026-12-21T17:05:31.821524+09:00",
+      "media_id": "18138903820706936",
+      "permalink": "https://www.instagram.com/reel/DhNAdG8PEED/",
+      "published_at": "2026-12-21T17:05:34+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
