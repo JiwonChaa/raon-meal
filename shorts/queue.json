@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-domino-amplifier-ko",
-      "slug": "curious-domino-amplifier",
-      "title": "작은 도미노가 거대한 도미노를 넘긴다",
-      "language": "ko",
-      "video": "curious-domino-amplifier-ko.mp4",
-      "caption": "curious-domino-amplifier-ko.txt",
-      "cover": "curious-domino-amplifier-ko-cover.jpg",
-      "video_sha256": "6c24e60eb6b67effe254ac53ce6db89dbcddedcb381074915e58f6af0c779a21",
-      "caption_sha256": "d0f9902540a1028d2832ca4286252a52fcbfd799c7f00ea8d29ddfc369dd1f84",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-domino-amplifier",
-      "slot": "A",
-      "scheduled_at": "2026-12-14T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "physics",
-        "keywords": [
-          "도미노 연쇄 반응",
-          "도미노 원리",
-          "위치 에너지"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#도미노",
-          "#위치에너지",
-          "#연쇄반응"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-domino-amplifier"
-      },
-      "creation_id": "18170973178537390",
-      "publish_requested_at": "2026-12-22T17:09:34.893101+09:00",
-      "media_id": "18110844014369398"
-    },
-    {
       "id": "curious-cornstarch-worms-ko",
       "slug": "curious-cornstarch-worms",
       "title": "전분물에서 일어서는 기둥",
@@ -6768,6 +6723,54 @@
       "permalink": "https://www.instagram.com/reel/DhNAUSLhthi/",
       "published_at": "2026-12-21T17:04:19+09:00",
       "at": "2026-12-21T17:04:19+09:00"
+    },
+    {
+      "id": "curious-domino-amplifier-ko",
+      "slug": "curious-domino-amplifier",
+      "title": "작은 도미노가 거대한 도미노를 넘긴다",
+      "language": "ko",
+      "video": "curious-domino-amplifier-ko.mp4",
+      "caption": "curious-domino-amplifier-ko.txt",
+      "cover": "curious-domino-amplifier-ko-cover.jpg",
+      "video_sha256": "6c24e60eb6b67effe254ac53ce6db89dbcddedcb381074915e58f6af0c779a21",
+      "caption_sha256": "d0f9902540a1028d2832ca4286252a52fcbfd799c7f00ea8d29ddfc369dd1f84",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-domino-amplifier",
+      "slot": "A",
+      "scheduled_at": "2026-12-14T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "physics",
+        "keywords": [
+          "도미노 연쇄 반응",
+          "도미노 원리",
+          "위치 에너지"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#도미노",
+          "#위치에너지",
+          "#연쇄반응"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-domino-amplifier"
+      },
+      "creation_id": "18170973178537390",
+      "publish_requested_at": "2026-12-22T17:09:34.893101+09:00",
+      "media_id": "18110844014369398",
+      "permalink": "https://www.instagram.com/reel/DhPls4ZJECl/",
+      "published_at": "2026-12-22T17:09:37+09:00",
+      "at": "2026-12-22T17:09:37+09:00"
     }
   ],
   "cancelled_for_remake": [
