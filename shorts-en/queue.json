@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-domino-amplifier-en",
-      "slug": "curious-domino-amplifier",
-      "title": "A tiny domino topples a giant",
-      "language": "en",
-      "video": "curious-domino-amplifier-en.mp4",
-      "caption": "curious-domino-amplifier-en.txt",
-      "cover": "curious-domino-amplifier-en-cover.jpg",
-      "video_sha256": "62ca6ada20854bcb809516df40f5dc19f7889f9d5393a1c69a973f8819d4b661",
-      "caption_sha256": "2cd0e5a1bcd6a1a788c4324d5a7e6b095ccc7ae3325f52917a7cdbd616b329e4",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-domino-amplifier",
-      "slot": "A",
-      "scheduled_at": "2026-12-14T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "physics",
-        "keywords": [
-          "domino chain reaction",
-          "domino physics",
-          "potential energy"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#dominoes",
-          "#potentialenergy",
-          "#chainreaction"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-domino-amplifier"
-      },
-      "creation_id": "18141159598768269",
-      "publish_requested_at": "2026-12-23T17:03:55.728225+09:00",
-      "media_id": "18033045731869588"
-    },
-    {
       "id": "curious-cornstarch-worms-en",
       "slug": "curious-cornstarch-worms",
       "title": "Columns that rise from cornstarch",
@@ -5902,6 +5857,53 @@
       "media_id": "18139984840707174",
       "permalink": "https://www.instagram.com/reel/DhPlEGzBkPt/",
       "published_at": "2026-12-22T17:04:03+09:00"
+    },
+    {
+      "id": "curious-domino-amplifier-en",
+      "slug": "curious-domino-amplifier",
+      "title": "A tiny domino topples a giant",
+      "language": "en",
+      "video": "curious-domino-amplifier-en.mp4",
+      "caption": "curious-domino-amplifier-en.txt",
+      "cover": "curious-domino-amplifier-en-cover.jpg",
+      "video_sha256": "62ca6ada20854bcb809516df40f5dc19f7889f9d5393a1c69a973f8819d4b661",
+      "caption_sha256": "2cd0e5a1bcd6a1a788c4324d5a7e6b095ccc7ae3325f52917a7cdbd616b329e4",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-domino-amplifier",
+      "slot": "A",
+      "scheduled_at": "2026-12-14T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "physics",
+        "keywords": [
+          "domino chain reaction",
+          "domino physics",
+          "potential energy"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#dominoes",
+          "#potentialenergy",
+          "#chainreaction"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-domino-amplifier"
+      },
+      "creation_id": "18141159598768269",
+      "publish_requested_at": "2026-12-23T17:03:55.728225+09:00",
+      "media_id": "18033045731869588",
+      "permalink": "https://www.instagram.com/reel/DhSJ3Yotn0d/",
+      "published_at": "2026-12-23T17:03:58+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
