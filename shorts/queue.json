@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-cornstarch-worms-ko",
-      "slug": "curious-cornstarch-worms",
-      "title": "전분물에서 일어서는 기둥",
-      "language": "ko",
-      "video": "curious-cornstarch-worms-ko.mp4",
-      "caption": "curious-cornstarch-worms-ko.txt",
-      "cover": "curious-cornstarch-worms-ko-cover.jpg",
-      "video_sha256": "1b82c78c4124acec2c431c00bd53d2503c62403bb8d8d586479b08bea4be7fd4",
-      "caption_sha256": "be83709f84376a84700e772f26444d46be95d579d5d2f46ff99dc656db6bb977",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-cornstarch-worms",
-      "slot": "A",
-      "scheduled_at": "2026-12-15T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "fluid",
-        "keywords": [
-          "전분물 진동",
-          "손가락 모양 기둥",
-          "이력 현상"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#전분물",
-          "#유체역학",
-          "#이력현상"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-cornstarch-worms"
-      },
-      "creation_id": "18171127336537390",
-      "publish_requested_at": "2026-12-23T17:04:36.423771+09:00",
-      "media_id": "18032195132943344"
-    },
-    {
       "id": "curious-kaye-effect-ko",
       "slug": "curious-kaye-effect",
       "title": "샴푸 줄기가 왜 튀어 오를까",
@@ -6774,6 +6729,54 @@
       "permalink": "https://www.instagram.com/reel/DhPls4ZJECl/",
       "published_at": "2026-12-22T17:09:37+09:00",
       "at": "2026-12-22T17:09:37+09:00"
+    },
+    {
+      "id": "curious-cornstarch-worms-ko",
+      "slug": "curious-cornstarch-worms",
+      "title": "전분물에서 일어서는 기둥",
+      "language": "ko",
+      "video": "curious-cornstarch-worms-ko.mp4",
+      "caption": "curious-cornstarch-worms-ko.txt",
+      "cover": "curious-cornstarch-worms-ko-cover.jpg",
+      "video_sha256": "1b82c78c4124acec2c431c00bd53d2503c62403bb8d8d586479b08bea4be7fd4",
+      "caption_sha256": "be83709f84376a84700e772f26444d46be95d579d5d2f46ff99dc656db6bb977",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-cornstarch-worms",
+      "slot": "A",
+      "scheduled_at": "2026-12-15T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "fluid",
+        "keywords": [
+          "전분물 진동",
+          "손가락 모양 기둥",
+          "이력 현상"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#전분물",
+          "#유체역학",
+          "#이력현상"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-cornstarch-worms"
+      },
+      "creation_id": "18171127336537390",
+      "publish_requested_at": "2026-12-23T17:04:36.423771+09:00",
+      "media_id": "18032195132943344",
+      "permalink": "https://www.instagram.com/reel/DhSJ7UhCQ_Z/",
+      "published_at": "2026-12-23T17:04:39+09:00",
+      "at": "2026-12-23T17:04:39+09:00"
     }
   ],
   "cancelled_for_remake": [
