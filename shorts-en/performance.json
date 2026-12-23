@@ -3621,6 +3621,26 @@
       "total_interactions": 1,
       "shares_per_1000_reach": 0.0,
       "saves_per_1000_reach": 0.0
+    },
+    {
+      "item_id": "curious-ferrofluid-spikes-en",
+      "media_id": "18139984840707174",
+      "permalink": "https://www.instagram.com/reel/DhPlEGzBkPt/",
+      "topic_family": "electromagnetism",
+      "window_hours": 24,
+      "actual_age_hours": 26.424,
+      "captured_at": "2026-12-23T10:29:27.653312+00:00",
+      "views": 117,
+      "reach": 111,
+      "average_watch_time_ms": 12115,
+      "total_watch_time_ms": 1344766,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 0.0
     }
   ]
 }
