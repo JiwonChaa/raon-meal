@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-kaye-effect-ko",
-      "slug": "curious-kaye-effect",
-      "title": "샴푸 줄기가 왜 튀어 오를까",
-      "language": "ko",
-      "video": "curious-kaye-effect-ko.mp4",
-      "caption": "curious-kaye-effect-ko.txt",
-      "cover": "curious-kaye-effect-ko-cover.jpg",
-      "video_sha256": "12a6f38f5f2dcb046fbd8fee2f1c28d6977285a4dad00c5bbfd2785c33dae234",
-      "caption_sha256": "0fc63fe25c6a8272f312c77e192bcf4179bad8cf48d0b05a139a48d1505547c2",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-kaye-effect",
-      "slot": "A",
-      "scheduled_at": "2026-12-16T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "fluid",
-        "keywords": [
-          "케이 효과",
-          "샴푸 줄기",
-          "전단 담화 액체"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#케이효과",
-          "#샴푸",
-          "#유체역학"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-kaye-effect"
-      },
-      "creation_id": "18171286567537390",
-      "publish_requested_at": "2026-12-24T17:05:24.644946+09:00",
-      "media_id": "18121251101621857"
-    },
-    {
       "id": "curious-euler-disk-ko",
       "slug": "curious-euler-disk",
       "title": "멈추기 직전 왜 더 빨리 떨까",
@@ -6780,6 +6735,54 @@
       "permalink": "https://www.instagram.com/reel/DhSJ7UhCQ_Z/",
       "published_at": "2026-12-23T17:04:39+09:00",
       "at": "2026-12-23T17:04:39+09:00"
+    },
+    {
+      "id": "curious-kaye-effect-ko",
+      "slug": "curious-kaye-effect",
+      "title": "샴푸 줄기가 왜 튀어 오를까",
+      "language": "ko",
+      "video": "curious-kaye-effect-ko.mp4",
+      "caption": "curious-kaye-effect-ko.txt",
+      "cover": "curious-kaye-effect-ko-cover.jpg",
+      "video_sha256": "12a6f38f5f2dcb046fbd8fee2f1c28d6977285a4dad00c5bbfd2785c33dae234",
+      "caption_sha256": "0fc63fe25c6a8272f312c77e192bcf4179bad8cf48d0b05a139a48d1505547c2",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-kaye-effect",
+      "slot": "A",
+      "scheduled_at": "2026-12-16T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "fluid",
+        "keywords": [
+          "케이 효과",
+          "샴푸 줄기",
+          "전단 담화 액체"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#케이효과",
+          "#샴푸",
+          "#유체역학"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-kaye-effect"
+      },
+      "creation_id": "18171286567537390",
+      "publish_requested_at": "2026-12-24T17:05:24.644946+09:00",
+      "media_id": "18121251101621857",
+      "permalink": "https://www.instagram.com/reel/DhUu1KQBZei/",
+      "published_at": "2026-12-24T17:05:27+09:00",
+      "at": "2026-12-24T17:05:27+09:00"
     }
   ],
   "cancelled_for_remake": [
