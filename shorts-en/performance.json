@@ -3641,6 +3641,46 @@
       "total_interactions": 0,
       "shares_per_1000_reach": 0.0,
       "saves_per_1000_reach": 0.0
+    },
+    {
+      "item_id": "curious-coffee-ring-en",
+      "media_id": "18138903820706936",
+      "permalink": "https://www.instagram.com/reel/DhNAdG8PEED/",
+      "topic_family": "fluid",
+      "window_hours": 72,
+      "actual_age_hours": 74.633,
+      "captured_at": "2026-12-24T10:43:33.224877+00:00",
+      "views": 143,
+      "reach": 121,
+      "average_watch_time_ms": 12911,
+      "total_watch_time_ms": 1613976,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 0.0
+    },
+    {
+      "item_id": "curious-domino-amplifier-en",
+      "media_id": "18033045731869588",
+      "permalink": "https://www.instagram.com/reel/DhSJ3Yotn0d/",
+      "topic_family": "physics",
+      "window_hours": 24,
+      "actual_age_hours": 26.66,
+      "captured_at": "2026-12-24T10:43:33.224877+00:00",
+      "views": 1354,
+      "reach": 1202,
+      "average_watch_time_ms": 34098,
+      "total_watch_time_ms": 41089178,
+      "likes": 25,
+      "comments": 0,
+      "shares": 1,
+      "saved": 1,
+      "total_interactions": 28,
+      "shares_per_1000_reach": 0.832,
+      "saves_per_1000_reach": 0.832
     }
   ]
 }
