@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-cornstarch-worms-en",
-      "slug": "curious-cornstarch-worms",
-      "title": "Columns that rise from cornstarch",
-      "language": "en",
-      "video": "curious-cornstarch-worms-en.mp4",
-      "caption": "curious-cornstarch-worms-en.txt",
-      "cover": "curious-cornstarch-worms-en-cover.jpg",
-      "video_sha256": "4222babae7f2cc24d01e8f167d51a5057b2f9673ed635cebc8c3e65e4744a150",
-      "caption_sha256": "f8aaef0c0ca4d344457c949cbf72b8f880a3ed98409e882269f441cfe5fbeaeb",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-cornstarch-worms",
-      "slot": "A",
-      "scheduled_at": "2026-12-15T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "fluid",
-        "keywords": [
-          "cornstarch and water",
-          "finger-like columns",
-          "stress hysteresis"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#cornstarch",
-          "#fluiddynamics",
-          "#hysteresis"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-cornstarch-worms"
-      },
-      "creation_id": "18141341500768269",
-      "publish_requested_at": "2026-12-24T17:03:49.074661+09:00",
-      "media_id": "18159210556557231"
-    },
-    {
       "id": "curious-kaye-effect-en",
       "slug": "curious-kaye-effect",
       "title": "Why does shampoo leap back up?",
@@ -5907,6 +5862,53 @@
       "media_id": "18033045731869588",
       "permalink": "https://www.instagram.com/reel/DhSJ3Yotn0d/",
       "published_at": "2026-12-23T17:03:58+09:00"
+    },
+    {
+      "id": "curious-cornstarch-worms-en",
+      "slug": "curious-cornstarch-worms",
+      "title": "Columns that rise from cornstarch",
+      "language": "en",
+      "video": "curious-cornstarch-worms-en.mp4",
+      "caption": "curious-cornstarch-worms-en.txt",
+      "cover": "curious-cornstarch-worms-en-cover.jpg",
+      "video_sha256": "4222babae7f2cc24d01e8f167d51a5057b2f9673ed635cebc8c3e65e4744a150",
+      "caption_sha256": "f8aaef0c0ca4d344457c949cbf72b8f880a3ed98409e882269f441cfe5fbeaeb",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-cornstarch-worms",
+      "slot": "A",
+      "scheduled_at": "2026-12-15T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "fluid",
+        "keywords": [
+          "cornstarch and water",
+          "finger-like columns",
+          "stress hysteresis"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#cornstarch",
+          "#fluiddynamics",
+          "#hysteresis"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-cornstarch-worms"
+      },
+      "creation_id": "18141341500768269",
+      "publish_requested_at": "2026-12-24T17:03:49.074661+09:00",
+      "media_id": "18159210556557231",
+      "permalink": "https://www.instagram.com/reel/DhUuphMpvfA/",
+      "published_at": "2026-12-24T17:03:51+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
