@@ -3681,6 +3681,46 @@
       "total_interactions": 28,
       "shares_per_1000_reach": 0.832,
       "saves_per_1000_reach": 0.832
+    },
+    {
+      "item_id": "curious-ferrofluid-spikes-en",
+      "media_id": "18139984840707174",
+      "permalink": "https://www.instagram.com/reel/DhPlEGzBkPt/",
+      "topic_family": "electromagnetism",
+      "window_hours": 72,
+      "actual_age_hours": 74.78,
+      "captured_at": "2026-12-25T10:50:52.738071+00:00",
+      "views": 118,
+      "reach": 112,
+      "average_watch_time_ms": 12018,
+      "total_watch_time_ms": 1346115,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 0.0
+    },
+    {
+      "item_id": "curious-cornstarch-worms-en",
+      "media_id": "18159210556557231",
+      "permalink": "https://www.instagram.com/reel/DhUuphMpvfA/",
+      "topic_family": "fluid",
+      "window_hours": 24,
+      "actual_age_hours": 26.784,
+      "captured_at": "2026-12-25T10:50:52.738071+00:00",
+      "views": 1137,
+      "reach": 977,
+      "average_watch_time_ms": 22276,
+      "total_watch_time_ms": 22209327,
+      "likes": 12,
+      "comments": 0,
+      "shares": 1,
+      "saved": 1,
+      "total_interactions": 14,
+      "shares_per_1000_reach": 1.024,
+      "saves_per_1000_reach": 1.024
     }
   ]
 }
