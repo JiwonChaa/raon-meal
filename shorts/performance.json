@@ -3681,6 +3681,46 @@
       "total_interactions": 13,
       "shares_per_1000_reach": 0.0,
       "saves_per_1000_reach": 3.974
+    },
+    {
+      "item_id": "curious-domino-amplifier-ko",
+      "media_id": "18110844014369398",
+      "permalink": "https://www.instagram.com/reel/DhPls4ZJECl/",
+      "topic_family": "physics",
+      "window_hours": 72,
+      "actual_age_hours": 74.686,
+      "captured_at": "2026-12-25T10:50:47.462191+00:00",
+      "views": 1607,
+      "reach": 1260,
+      "average_watch_time_ms": 13537,
+      "total_watch_time_ms": 17165298,
+      "likes": 7,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 8,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 0.794
+    },
+    {
+      "item_id": "curious-kaye-effect-ko",
+      "media_id": "18121251101621857",
+      "permalink": "https://www.instagram.com/reel/DhUu1KQBZei/",
+      "topic_family": "fluid",
+      "window_hours": 24,
+      "actual_age_hours": 26.756,
+      "captured_at": "2026-12-25T10:50:47.462191+00:00",
+      "views": 2343,
+      "reach": 1770,
+      "average_watch_time_ms": 11904,
+      "total_watch_time_ms": 21677241,
+      "likes": 14,
+      "comments": 0,
+      "shares": 3,
+      "saved": 9,
+      "total_interactions": 26,
+      "shares_per_1000_reach": 1.695,
+      "saves_per_1000_reach": 5.085
     }
   ]
 }
