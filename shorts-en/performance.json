@@ -3721,6 +3721,26 @@
       "total_interactions": 14,
       "shares_per_1000_reach": 1.024,
       "saves_per_1000_reach": 1.024
+    },
+    {
+      "item_id": "curious-domino-amplifier-en",
+      "media_id": "18033045731869588",
+      "permalink": "https://www.instagram.com/reel/DhSJ3Yotn0d/",
+      "topic_family": "physics",
+      "window_hours": 72,
+      "actual_age_hours": 74.289,
+      "captured_at": "2026-12-26T10:21:17.654813+00:00",
+      "views": 1355,
+      "reach": 1204,
+      "average_watch_time_ms": 34071,
+      "total_watch_time_ms": 41090273,
+      "likes": 25,
+      "comments": 0,
+      "shares": 1,
+      "saved": 1,
+      "total_interactions": 28,
+      "shares_per_1000_reach": 0.831,
+      "saves_per_1000_reach": 0.831
     }
   ]
 }
