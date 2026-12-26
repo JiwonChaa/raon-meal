@@ -3721,6 +3721,26 @@
       "total_interactions": 26,
       "shares_per_1000_reach": 1.695,
       "saves_per_1000_reach": 5.085
+    },
+    {
+      "item_id": "curious-cornstarch-worms-ko",
+      "media_id": "18032195132943344",
+      "permalink": "https://www.instagram.com/reel/DhSJ7UhCQ_Z/",
+      "topic_family": "fluid",
+      "window_hours": 72,
+      "actual_age_hours": 74.276,
+      "captured_at": "2026-12-26T10:21:13.815138+00:00",
+      "views": 2039,
+      "reach": 1588,
+      "average_watch_time_ms": 10593,
+      "total_watch_time_ms": 16906848,
+      "likes": 8,
+      "comments": 0,
+      "shares": 0,
+      "saved": 6,
+      "total_interactions": 14,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 3.778
     }
   ]
 }
