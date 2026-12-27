@@ -3741,6 +3741,26 @@
       "total_interactions": 14,
       "shares_per_1000_reach": 0.0,
       "saves_per_1000_reach": 3.778
+    },
+    {
+      "item_id": "curious-kaye-effect-ko",
+      "media_id": "18121251101621857",
+      "permalink": "https://www.instagram.com/reel/DhUu1KQBZei/",
+      "topic_family": "fluid",
+      "window_hours": 72,
+      "actual_age_hours": 77.59,
+      "captured_at": "2026-12-27T13:40:51.492156+00:00",
+      "views": 2571,
+      "reach": 1933,
+      "average_watch_time_ms": 11617,
+      "total_watch_time_ms": 23083521,
+      "likes": 15,
+      "comments": 0,
+      "shares": 3,
+      "saved": 9,
+      "total_interactions": 27,
+      "shares_per_1000_reach": 1.552,
+      "saves_per_1000_reach": 4.656
     }
   ]
 }
