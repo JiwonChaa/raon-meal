@@ -45,7 +45,8 @@
         "controlled_change": "second_visible_result",
         "pair_id": "curious-euler-disk"
       },
-      "creation_id": "18172099300537390"
+      "creation_id": "18172099300537390",
+      "publish_requested_at": "2026-12-28T17:03:25.316722+09:00"
     },
     {
       "id": "curious-walking-droplets-ko",
