@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-euler-disk-ko",
-      "slug": "curious-euler-disk",
-      "title": "멈추기 직전 왜 더 빨리 떨까",
-      "language": "ko",
-      "video": "curious-euler-disk-ko.mp4",
-      "caption": "curious-euler-disk-ko.txt",
-      "cover": "curious-euler-disk-ko-cover.jpg",
-      "video_sha256": "84fa7eadbec1a8ffa6fef98bc0d3c2956b7d38d4427287d560bb13c455ec351a",
-      "caption_sha256": "17e513639d7868c2126ca7a23f542660ef94dcdfbbf713825ca16f94d50debbb",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-euler-disk",
-      "slot": "A",
-      "scheduled_at": "2026-12-17T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "physics",
-        "keywords": [
-          "동전 회전",
-          "동전 떨림",
-          "회전 원판"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#동전",
-          "#돌림힘",
-          "#회전운동"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-euler-disk"
-      },
-      "creation_id": "18172099300537390",
-      "publish_requested_at": "2026-12-28T17:03:25.316722+09:00",
-      "media_id": "18138314777497318"
-    },
-    {
       "id": "curious-walking-droplets-ko",
       "slug": "curious-walking-droplets",
       "title": "기름 위를 걷는 기름방울",
@@ -6786,6 +6741,54 @@
       "permalink": "https://www.instagram.com/reel/DhUu1KQBZei/",
       "published_at": "2026-12-24T17:05:27+09:00",
       "at": "2026-12-24T17:05:27+09:00"
+    },
+    {
+      "id": "curious-euler-disk-ko",
+      "slug": "curious-euler-disk",
+      "title": "멈추기 직전 왜 더 빨리 떨까",
+      "language": "ko",
+      "video": "curious-euler-disk-ko.mp4",
+      "caption": "curious-euler-disk-ko.txt",
+      "cover": "curious-euler-disk-ko-cover.jpg",
+      "video_sha256": "84fa7eadbec1a8ffa6fef98bc0d3c2956b7d38d4427287d560bb13c455ec351a",
+      "caption_sha256": "17e513639d7868c2126ca7a23f542660ef94dcdfbbf713825ca16f94d50debbb",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-euler-disk",
+      "slot": "A",
+      "scheduled_at": "2026-12-17T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "physics",
+        "keywords": [
+          "동전 회전",
+          "동전 떨림",
+          "회전 원판"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#동전",
+          "#돌림힘",
+          "#회전운동"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-euler-disk"
+      },
+      "creation_id": "18172099300537390",
+      "publish_requested_at": "2026-12-28T17:03:25.316722+09:00",
+      "media_id": "18138314777497318",
+      "permalink": "https://www.instagram.com/reel/DhfByHrSvpQ/",
+      "published_at": "2026-12-28T17:03:28+09:00",
+      "at": "2026-12-28T17:03:28+09:00"
     }
   ],
   "cancelled_for_remake": [
