@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-kaye-effect-en",
-      "slug": "curious-kaye-effect",
-      "title": "Why does shampoo leap back up?",
-      "language": "en",
-      "video": "curious-kaye-effect-en.mp4",
-      "caption": "curious-kaye-effect-en.txt",
-      "cover": "curious-kaye-effect-en-cover.jpg",
-      "video_sha256": "9a333b58b8c08e9642e29f0a3d7cf9f99d6be70a23f1587378fbe7dd74e9dcfd",
-      "caption_sha256": "022e6a248331b52c4d10e75c61bb528c273a6b8248fdcb30908021fb2b4ea304",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-kaye-effect",
-      "slot": "A",
-      "scheduled_at": "2026-12-16T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "fluid",
-        "keywords": [
-          "Kaye effect",
-          "leaping shampoo",
-          "shear-thinning liquid"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#kayeeffect",
-          "#shampoo",
-          "#fluiddynamics"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-kaye-effect"
-      },
-      "creation_id": "18142119067768269",
-      "publish_requested_at": "2026-12-28T17:03:32.922387+09:00",
-      "media_id": "18510846907105314"
-    },
-    {
       "id": "curious-euler-disk-en",
       "slug": "curious-euler-disk",
       "title": "Why does a coin speed up as it stops?",
@@ -5912,6 +5867,53 @@
       "media_id": "18159210556557231",
       "permalink": "https://www.instagram.com/reel/DhUuphMpvfA/",
       "published_at": "2026-12-24T17:03:51+09:00"
+    },
+    {
+      "id": "curious-kaye-effect-en",
+      "slug": "curious-kaye-effect",
+      "title": "Why does shampoo leap back up?",
+      "language": "en",
+      "video": "curious-kaye-effect-en.mp4",
+      "caption": "curious-kaye-effect-en.txt",
+      "cover": "curious-kaye-effect-en-cover.jpg",
+      "video_sha256": "9a333b58b8c08e9642e29f0a3d7cf9f99d6be70a23f1587378fbe7dd74e9dcfd",
+      "caption_sha256": "022e6a248331b52c4d10e75c61bb528c273a6b8248fdcb30908021fb2b4ea304",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-kaye-effect",
+      "slot": "A",
+      "scheduled_at": "2026-12-16T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "fluid",
+        "keywords": [
+          "Kaye effect",
+          "leaping shampoo",
+          "shear-thinning liquid"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#kayeeffect",
+          "#shampoo",
+          "#fluiddynamics"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-kaye-effect"
+      },
+      "creation_id": "18142119067768269",
+      "publish_requested_at": "2026-12-28T17:03:32.922387+09:00",
+      "media_id": "18510846907105314",
+      "permalink": "https://www.instagram.com/reel/DhfBy6aBfcj/",
+      "published_at": "2026-12-28T17:03:35+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
