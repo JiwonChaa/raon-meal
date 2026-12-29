@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-walking-droplets-ko",
-      "slug": "curious-walking-droplets",
-      "title": "기름 위를 걷는 기름방울",
-      "language": "ko",
-      "video": "curious-walking-droplets-ko.mp4",
-      "caption": "curious-walking-droplets-ko.txt",
-      "cover": "curious-walking-droplets-ko-cover.jpg",
-      "video_sha256": "412c8577047074e072cbea7745002d6c05a63ec063d95d7b630e0ce638d98324",
-      "caption_sha256": "e20a44dace4cd480e95038c4b60a41d7e89e5fe96dd7be23dcb8a3b4f1341c98",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-walking-droplets",
-      "slot": "A",
-      "scheduled_at": "2026-12-18T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "fluid",
-        "keywords": [
-          "걷는 기름방울",
-          "진동하는 기름",
-          "파일럿 파동"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#걷는기름방울",
-          "#파일럿파동",
-          "#유체역학"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-walking-droplets"
-      },
-      "creation_id": "18172338214537390",
-      "publish_requested_at": "2026-12-29T17:03:43.244735+09:00",
-      "media_id": "18327810325303873"
-    },
-    {
       "id": "curious-cold-drink-ko",
       "slug": "curious-cold-drink",
       "title": "소금을 넣으면 왜 더 빨리 식을까",
@@ -6792,6 +6747,54 @@
       "permalink": "https://www.instagram.com/reel/DhfByHrSvpQ/",
       "published_at": "2026-12-28T17:03:28+09:00",
       "at": "2026-12-28T17:03:28+09:00"
+    },
+    {
+      "id": "curious-walking-droplets-ko",
+      "slug": "curious-walking-droplets",
+      "title": "기름 위를 걷는 기름방울",
+      "language": "ko",
+      "video": "curious-walking-droplets-ko.mp4",
+      "caption": "curious-walking-droplets-ko.txt",
+      "cover": "curious-walking-droplets-ko-cover.jpg",
+      "video_sha256": "412c8577047074e072cbea7745002d6c05a63ec063d95d7b630e0ce638d98324",
+      "caption_sha256": "e20a44dace4cd480e95038c4b60a41d7e89e5fe96dd7be23dcb8a3b4f1341c98",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-walking-droplets",
+      "slot": "A",
+      "scheduled_at": "2026-12-18T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "fluid",
+        "keywords": [
+          "걷는 기름방울",
+          "진동하는 기름",
+          "파일럿 파동"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#걷는기름방울",
+          "#파일럿파동",
+          "#유체역학"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-walking-droplets"
+      },
+      "creation_id": "18172338214537390",
+      "publish_requested_at": "2026-12-29T17:03:43.244735+09:00",
+      "media_id": "18327810325303873",
+      "permalink": "https://www.instagram.com/reel/DhhmmA9hfu7/",
+      "published_at": "2026-12-29T17:03:47+09:00",
+      "at": "2026-12-29T17:03:47+09:00"
     }
   ],
   "cancelled_for_remake": [
