@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-euler-disk-en",
-      "slug": "curious-euler-disk",
-      "title": "Why does a coin speed up as it stops?",
-      "language": "en",
-      "video": "curious-euler-disk-en.mp4",
-      "caption": "curious-euler-disk-en.txt",
-      "cover": "curious-euler-disk-en-cover.jpg",
-      "video_sha256": "211a1e82e634cf7cf99b8a639e255c0f3d079c214f9a1318ba59f4e926c89756",
-      "caption_sha256": "8a5e7da5ffd9cd1a02d72cd473bc06f7a53ae75038010efa9ce8082ef29548f2",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-euler-disk",
-      "slot": "A",
-      "scheduled_at": "2026-12-17T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "physics",
-        "keywords": [
-          "spinning coin",
-          "coin wobble",
-          "rolling disk"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#coin",
-          "#torque",
-          "#rotation"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-euler-disk"
-      },
-      "creation_id": "18142287655768269",
-      "publish_requested_at": "2026-12-29T17:03:42.881713+09:00",
-      "media_id": "18136755901697267"
-    },
-    {
       "id": "curious-walking-droplets-en",
       "slug": "curious-walking-droplets",
       "title": "Droplets that walk on oil",
@@ -5917,6 +5872,53 @@
       "media_id": "18510846907105314",
       "permalink": "https://www.instagram.com/reel/DhfBy6aBfcj/",
       "published_at": "2026-12-28T17:03:35+09:00"
+    },
+    {
+      "id": "curious-euler-disk-en",
+      "slug": "curious-euler-disk",
+      "title": "Why does a coin speed up as it stops?",
+      "language": "en",
+      "video": "curious-euler-disk-en.mp4",
+      "caption": "curious-euler-disk-en.txt",
+      "cover": "curious-euler-disk-en-cover.jpg",
+      "video_sha256": "211a1e82e634cf7cf99b8a639e255c0f3d079c214f9a1318ba59f4e926c89756",
+      "caption_sha256": "8a5e7da5ffd9cd1a02d72cd473bc06f7a53ae75038010efa9ce8082ef29548f2",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-euler-disk",
+      "slot": "A",
+      "scheduled_at": "2026-12-17T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "physics",
+        "keywords": [
+          "spinning coin",
+          "coin wobble",
+          "rolling disk"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#coin",
+          "#torque",
+          "#rotation"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-euler-disk"
+      },
+      "creation_id": "18142287655768269",
+      "publish_requested_at": "2026-12-29T17:03:42.881713+09:00",
+      "media_id": "18136755901697267",
+      "permalink": "https://www.instagram.com/reel/DhhmnD6hfRV/",
+      "published_at": "2026-12-29T17:03:45+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
