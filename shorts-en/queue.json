@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-walking-droplets-en",
-      "slug": "curious-walking-droplets",
-      "title": "Droplets that walk on oil",
-      "language": "en",
-      "video": "curious-walking-droplets-en.mp4",
-      "caption": "curious-walking-droplets-en.txt",
-      "cover": "curious-walking-droplets-en-cover.jpg",
-      "video_sha256": "eaaa86e0dfa67cc1481b313c2fa0c3bf312d55e295210e9be9b133116f1dff3b",
-      "caption_sha256": "4aa4837b8b826015ecdeca96f79a412487673230451bdfb2deb055ade28294e6",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-walking-droplets",
-      "slot": "A",
-      "scheduled_at": "2026-12-18T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "fluid",
-        "keywords": [
-          "walking droplet",
-          "vibrating oil bath",
-          "pilot wave"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#walkingdroplets",
-          "#pilotwave",
-          "#fluiddynamics"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-walking-droplets"
-      },
-      "creation_id": "18142475536768269",
-      "publish_requested_at": "2026-12-30T17:03:35.531271+09:00",
-      "media_id": "18113752610112254"
-    },
-    {
       "id": "curious-cold-drink-en",
       "slug": "curious-cold-drink",
       "title": "Why does salt chill drinks faster?",
@@ -5922,6 +5877,53 @@
       "media_id": "18136755901697267",
       "permalink": "https://www.instagram.com/reel/DhhmnD6hfRV/",
       "published_at": "2026-12-29T17:03:45+09:00"
+    },
+    {
+      "id": "curious-walking-droplets-en",
+      "slug": "curious-walking-droplets",
+      "title": "Droplets that walk on oil",
+      "language": "en",
+      "video": "curious-walking-droplets-en.mp4",
+      "caption": "curious-walking-droplets-en.txt",
+      "cover": "curious-walking-droplets-en-cover.jpg",
+      "video_sha256": "eaaa86e0dfa67cc1481b313c2fa0c3bf312d55e295210e9be9b133116f1dff3b",
+      "caption_sha256": "4aa4837b8b826015ecdeca96f79a412487673230451bdfb2deb055ade28294e6",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-walking-droplets",
+      "slot": "A",
+      "scheduled_at": "2026-12-18T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "fluid",
+        "keywords": [
+          "walking droplet",
+          "vibrating oil bath",
+          "pilot wave"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#walkingdroplets",
+          "#pilotwave",
+          "#fluiddynamics"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-walking-droplets"
+      },
+      "creation_id": "18142475536768269",
+      "publish_requested_at": "2026-12-30T17:03:35.531271+09:00",
+      "media_id": "18113752610112254",
+      "permalink": "https://www.instagram.com/reel/DhkLY_Bxk7T/",
+      "published_at": "2026-12-30T17:03:38+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
