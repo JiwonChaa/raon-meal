@@ -3781,6 +3781,26 @@
       "total_interactions": 1,
       "shares_per_1000_reach": 0.0,
       "saves_per_1000_reach": 4.831
+    },
+    {
+      "item_id": "curious-euler-disk-en",
+      "media_id": "18136755901697267",
+      "permalink": "https://www.instagram.com/reel/DhhmnD6hfRV/",
+      "topic_family": "physics",
+      "window_hours": 24,
+      "actual_age_hours": 33.139,
+      "captured_at": "2026-12-30T17:12:05.008545+00:00",
+      "views": 142,
+      "reach": 125,
+      "average_watch_time_ms": 22750,
+      "total_watch_time_ms": 2843842,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 4,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 0.0
     }
   ]
 }
