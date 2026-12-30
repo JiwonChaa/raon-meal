@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-cold-drink-ko",
-      "slug": "curious-cold-drink",
-      "title": "소금을 넣으면 왜 더 빨리 식을까",
-      "language": "ko",
-      "video": "curious-cold-drink-ko.mp4",
-      "caption": "curious-cold-drink-ko.txt",
-      "cover": "curious-cold-drink-ko-cover.jpg",
-      "video_sha256": "2e621a707cc3201f58f46bbca94d9d7108ddb8ec51e9e504f9e2457a89f4156d",
-      "caption_sha256": "0424bb6f66688642b685851ce5fa6adbcb8649810acfd5a3c617416e28b8b17f",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-cold-drink",
-      "slot": "A",
-      "scheduled_at": "2026-12-21T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "thermal",
-        "keywords": [
-          "소금 얼음물",
-          "음료 빨리 식히기",
-          "어는점 내림"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#열역학",
-          "#어는점내림",
-          "#소금얼음물"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-cold-drink"
-      },
-      "creation_id": "18172488676537390",
-      "publish_requested_at": "2026-12-30T17:05:17.332454+09:00",
-      "media_id": "18132456538912203"
-    },
-    {
       "id": "curious-falling-chimney-ko",
       "slug": "curious-falling-chimney",
       "title": "쓰러지는 굴뚝은 왜 공중에서 부러질까",
@@ -6798,6 +6753,54 @@
       "permalink": "https://www.instagram.com/reel/DhhmmA9hfu7/",
       "published_at": "2026-12-29T17:03:47+09:00",
       "at": "2026-12-29T17:03:47+09:00"
+    },
+    {
+      "id": "curious-cold-drink-ko",
+      "slug": "curious-cold-drink",
+      "title": "소금을 넣으면 왜 더 빨리 식을까",
+      "language": "ko",
+      "video": "curious-cold-drink-ko.mp4",
+      "caption": "curious-cold-drink-ko.txt",
+      "cover": "curious-cold-drink-ko-cover.jpg",
+      "video_sha256": "2e621a707cc3201f58f46bbca94d9d7108ddb8ec51e9e504f9e2457a89f4156d",
+      "caption_sha256": "0424bb6f66688642b685851ce5fa6adbcb8649810acfd5a3c617416e28b8b17f",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-cold-drink",
+      "slot": "A",
+      "scheduled_at": "2026-12-21T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "thermal",
+        "keywords": [
+          "소금 얼음물",
+          "음료 빨리 식히기",
+          "어는점 내림"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#열역학",
+          "#어는점내림",
+          "#소금얼음물"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-cold-drink"
+      },
+      "creation_id": "18172488676537390",
+      "publish_requested_at": "2026-12-30T17:05:17.332454+09:00",
+      "media_id": "18132456538912203",
+      "permalink": "https://www.instagram.com/reel/DhkLkOjqQR8/",
+      "published_at": "2026-12-30T17:05:20+09:00",
+      "at": "2026-12-30T17:05:20+09:00"
     }
   ],
   "cancelled_for_remake": [
