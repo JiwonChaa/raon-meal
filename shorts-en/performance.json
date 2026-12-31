@@ -3801,6 +3801,46 @@
       "total_interactions": 4,
       "shares_per_1000_reach": 0.0,
       "saves_per_1000_reach": 0.0
+    },
+    {
+      "item_id": "curious-kaye-effect-en",
+      "media_id": "18510846907105314",
+      "permalink": "https://www.instagram.com/reel/DhfBy6aBfcj/",
+      "topic_family": "fluid",
+      "window_hours": 72,
+      "actual_age_hours": 81.334,
+      "captured_at": "2026-12-31T17:23:38.795393+00:00",
+      "views": 223,
+      "reach": 208,
+      "average_watch_time_ms": 16609,
+      "total_watch_time_ms": 3438121,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 1,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 4.808
+    },
+    {
+      "item_id": "curious-walking-droplets-en",
+      "media_id": "18113752610112254",
+      "permalink": "https://www.instagram.com/reel/DhkLY_Bxk7T/",
+      "topic_family": "fluid",
+      "window_hours": 24,
+      "actual_age_hours": 33.334,
+      "captured_at": "2026-12-31T17:23:38.795393+00:00",
+      "views": 140,
+      "reach": 122,
+      "average_watch_time_ms": 19328,
+      "total_watch_time_ms": 2377415,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 0.0
     }
   ]
 }
