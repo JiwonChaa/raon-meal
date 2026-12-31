@@ -3801,6 +3801,46 @@
       "total_interactions": 26,
       "shares_per_1000_reach": 1.732,
       "saves_per_1000_reach": 7.792
+    },
+    {
+      "item_id": "curious-euler-disk-ko",
+      "media_id": "18138314777497318",
+      "permalink": "https://www.instagram.com/reel/DhfByHrSvpQ/",
+      "topic_family": "physics",
+      "window_hours": 72,
+      "actual_age_hours": 81.335,
+      "captured_at": "2026-12-31T17:23:34.843293+00:00",
+      "views": 2110,
+      "reach": 1539,
+      "average_watch_time_ms": 13806,
+      "total_watch_time_ms": 22753224,
+      "likes": 17,
+      "comments": 0,
+      "shares": 13,
+      "saved": 7,
+      "total_interactions": 38,
+      "shares_per_1000_reach": 8.447,
+      "saves_per_1000_reach": 4.548
+    },
+    {
+      "item_id": "curious-cold-drink-ko",
+      "media_id": "18132456538912203",
+      "permalink": "https://www.instagram.com/reel/DhkLkOjqQR8/",
+      "topic_family": "thermal",
+      "window_hours": 24,
+      "actual_age_hours": 33.304,
+      "captured_at": "2026-12-31T17:23:34.843293+00:00",
+      "views": 1975,
+      "reach": 1533,
+      "average_watch_time_ms": 11348,
+      "total_watch_time_ms": 17725811,
+      "likes": 6,
+      "comments": 0,
+      "shares": 1,
+      "saved": 9,
+      "total_interactions": 16,
+      "shares_per_1000_reach": 0.652,
+      "saves_per_1000_reach": 5.871
     }
   ]
 }
