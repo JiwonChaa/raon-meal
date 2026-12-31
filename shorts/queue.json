@@ -5,51 +5,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-falling-chimney-ko",
-      "slug": "curious-falling-chimney",
-      "title": "쓰러지는 굴뚝은 왜 공중에서 부러질까",
-      "language": "ko",
-      "video": "curious-falling-chimney-ko.mp4",
-      "caption": "curious-falling-chimney-ko.txt",
-      "cover": "curious-falling-chimney-ko-cover.jpg",
-      "video_sha256": "392c76dad0059fd1024f55bf2cac2327c6658cfd431427475fb2733ca839cdb2",
-      "caption_sha256": "2a4937e36b1f17259c23f1c1988a57f9c4f1a463a1ada8db24abbdb4f303106c",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-falling-chimney",
-      "slot": "A",
-      "scheduled_at": "2026-12-22T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "physics",
-        "keywords": [
-          "쓰러지는 굴뚝",
-          "굽힘 모멘트",
-          "회전 운동"
-        ],
-        "hashtags": [
-          "#과학",
-          "#물리",
-          "#굴뚝",
-          "#굽힘모멘트",
-          "#회전운동"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-falling-chimney"
-      },
-      "creation_id": "18172640860537390",
-      "publish_requested_at": "2026-12-31T17:04:01.182393+09:00",
-      "media_id": "18121065605180794"
-    },
-    {
       "id": "curious-tape-xray-ko",
       "slug": "curious-tape-xray",
       "title": "테이프를 뗄 때 나오는 빛",
@@ -6804,6 +6759,54 @@
       "permalink": "https://www.instagram.com/reel/DhkLkOjqQR8/",
       "published_at": "2026-12-30T17:05:20+09:00",
       "at": "2026-12-30T17:05:20+09:00"
+    },
+    {
+      "id": "curious-falling-chimney-ko",
+      "slug": "curious-falling-chimney",
+      "title": "쓰러지는 굴뚝은 왜 공중에서 부러질까",
+      "language": "ko",
+      "video": "curious-falling-chimney-ko.mp4",
+      "caption": "curious-falling-chimney-ko.txt",
+      "cover": "curious-falling-chimney-ko-cover.jpg",
+      "video_sha256": "392c76dad0059fd1024f55bf2cac2327c6658cfd431427475fb2733ca839cdb2",
+      "caption_sha256": "2a4937e36b1f17259c23f1c1988a57f9c4f1a463a1ada8db24abbdb4f303106c",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-falling-chimney",
+      "slot": "A",
+      "scheduled_at": "2026-12-22T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "physics",
+        "keywords": [
+          "쓰러지는 굴뚝",
+          "굽힘 모멘트",
+          "회전 운동"
+        ],
+        "hashtags": [
+          "#과학",
+          "#물리",
+          "#굴뚝",
+          "#굽힘모멘트",
+          "#회전운동"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-falling-chimney"
+      },
+      "creation_id": "18172640860537390",
+      "publish_requested_at": "2026-12-31T17:04:01.182393+09:00",
+      "media_id": "18121065605180794",
+      "permalink": "https://www.instagram.com/reel/DhmwPKwhRmS/",
+      "published_at": "2026-12-31T17:04:04+09:00",
+      "at": "2026-12-31T17:04:04+09:00"
     }
   ],
   "cancelled_for_remake": [
