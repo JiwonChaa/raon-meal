@@ -45,7 +45,8 @@
         "controlled_change": "second_visible_result",
         "pair_id": "curious-falling-chimney"
       },
-      "creation_id": "18172640860537390"
+      "creation_id": "18172640860537390",
+      "publish_requested_at": "2026-12-31T17:04:01.182393+09:00"
     },
     {
       "id": "curious-tape-xray-ko",
