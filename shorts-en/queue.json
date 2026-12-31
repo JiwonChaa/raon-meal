@@ -8,51 +8,6 @@
   "paused": false,
   "queue": [
     {
-      "id": "curious-cold-drink-en",
-      "slug": "curious-cold-drink",
-      "title": "Why does salt chill drinks faster?",
-      "language": "en",
-      "video": "curious-cold-drink-en.mp4",
-      "caption": "curious-cold-drink-en.txt",
-      "cover": "curious-cold-drink-en-cover.jpg",
-      "video_sha256": "53ccd736b7d72ba9a5eea86523f469f88773613ce5002dab519195f74ded887d",
-      "caption_sha256": "4bf44957cb64af0b24a5a7bad026efab2cf650ce2d7be9b990702277bac4389a",
-      "reviewed": true,
-      "status": "pending",
-      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
-      "human_listening_approved": false,
-      "pair_id": "curious-cold-drink",
-      "slot": "A",
-      "scheduled_at": "2026-12-21T17:00:00+09:00",
-      "content_policy": {
-        "version": 1,
-        "mode": "full",
-        "topic_family": "thermal",
-        "keywords": [
-          "salted ice water",
-          "cool a drink fast",
-          "freezing point depression"
-        ],
-        "hashtags": [
-          "#science",
-          "#physics",
-          "#thermodynamics",
-          "#freezingpoint",
-          "#icewater"
-        ],
-        "measurement_hours": [
-          24,
-          72
-        ],
-        "hook": "visible_result_first_2s",
-        "controlled_change": "second_visible_result",
-        "pair_id": "curious-cold-drink"
-      },
-      "creation_id": "18142668298768269",
-      "publish_requested_at": "2026-12-31T17:03:45.094799+09:00",
-      "media_id": "18004460598021496"
-    },
-    {
       "id": "curious-falling-chimney-en",
       "slug": "curious-falling-chimney",
       "title": "Why do falling chimneys snap?",
@@ -5927,6 +5882,53 @@
       "media_id": "18113752610112254",
       "permalink": "https://www.instagram.com/reel/DhkLY_Bxk7T/",
       "published_at": "2026-12-30T17:03:38+09:00"
+    },
+    {
+      "id": "curious-cold-drink-en",
+      "slug": "curious-cold-drink",
+      "title": "Why does salt chill drinks faster?",
+      "language": "en",
+      "video": "curious-cold-drink-en.mp4",
+      "caption": "curious-cold-drink-en.txt",
+      "cover": "curious-cold-drink-en-cover.jpg",
+      "video_sha256": "53ccd736b7d72ba9a5eea86523f469f88773613ce5002dab519195f74ded887d",
+      "caption_sha256": "4bf44957cb64af0b24a5a7bad026efab2cf650ce2d7be9b990702277bac4389a",
+      "reviewed": true,
+      "status": "published",
+      "approval": "User asked for the full series to be produced and queued for weekdays at 17:00 KST (2026-11-21).",
+      "human_listening_approved": false,
+      "pair_id": "curious-cold-drink",
+      "slot": "A",
+      "scheduled_at": "2026-12-21T17:00:00+09:00",
+      "content_policy": {
+        "version": 1,
+        "mode": "full",
+        "topic_family": "thermal",
+        "keywords": [
+          "salted ice water",
+          "cool a drink fast",
+          "freezing point depression"
+        ],
+        "hashtags": [
+          "#science",
+          "#physics",
+          "#thermodynamics",
+          "#freezingpoint",
+          "#icewater"
+        ],
+        "measurement_hours": [
+          24,
+          72
+        ],
+        "hook": "visible_result_first_2s",
+        "controlled_change": "second_visible_result",
+        "pair_id": "curious-cold-drink"
+      },
+      "creation_id": "18142668298768269",
+      "publish_requested_at": "2026-12-31T17:03:45.094799+09:00",
+      "media_id": "18004460598021496",
+      "permalink": "https://www.instagram.com/reel/DhmwMAHPrqW/",
+      "published_at": "2026-12-31T17:03:49+09:00"
     }
   ],
   "scheduler": "Cloudflare primary, GitHub schedule fallback",
