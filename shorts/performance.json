@@ -3841,6 +3841,46 @@
       "total_interactions": 16,
       "shares_per_1000_reach": 0.652,
       "saves_per_1000_reach": 5.871
+    },
+    {
+      "item_id": "curious-walking-droplets-ko",
+      "media_id": "18327810325303873",
+      "permalink": "https://www.instagram.com/reel/DhhmmA9hfu7/",
+      "topic_family": "fluid",
+      "window_hours": 72,
+      "actual_age_hours": 81.572,
+      "captured_at": "2027-01-01T17:38:06.215997+00:00",
+      "views": 1596,
+      "reach": 1231,
+      "average_watch_time_ms": 10043,
+      "total_watch_time_ms": 12574847,
+      "likes": 14,
+      "comments": 0,
+      "shares": 2,
+      "saved": 9,
+      "total_interactions": 26,
+      "shares_per_1000_reach": 1.625,
+      "saves_per_1000_reach": 7.311
+    },
+    {
+      "item_id": "curious-falling-chimney-ko",
+      "media_id": "18121065605180794",
+      "permalink": "https://www.instagram.com/reel/DhmwPKwhRmS/",
+      "topic_family": "physics",
+      "window_hours": 24,
+      "actual_age_hours": 33.567,
+      "captured_at": "2027-01-01T17:38:06.215997+00:00",
+      "views": 8685,
+      "reach": 7324,
+      "average_watch_time_ms": 29976,
+      "total_watch_time_ms": 217268457,
+      "likes": 133,
+      "comments": 1,
+      "shares": 53,
+      "saved": 73,
+      "total_interactions": 266,
+      "shares_per_1000_reach": 7.236,
+      "saves_per_1000_reach": 9.967
     }
   ]
 }
