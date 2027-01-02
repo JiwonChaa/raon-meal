@@ -3881,6 +3881,26 @@
       "total_interactions": 2,
       "shares_per_1000_reach": 0.0,
       "saves_per_1000_reach": 8.772
+    },
+    {
+      "item_id": "curious-walking-droplets-en",
+      "media_id": "18113752610112254",
+      "permalink": "https://www.instagram.com/reel/DhkLY_Bxk7T/",
+      "topic_family": "fluid",
+      "window_hours": 72,
+      "actual_age_hours": 80.41,
+      "captured_at": "2027-01-02T16:28:14.426090+00:00",
+      "views": 141,
+      "reach": 122,
+      "average_watch_time_ms": 19031,
+      "total_watch_time_ms": 2378973,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "shares_per_1000_reach": 0.0,
+      "saves_per_1000_reach": 0.0
     }
   ]
 }
