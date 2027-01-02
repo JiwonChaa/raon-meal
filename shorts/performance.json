@@ -3881,6 +3881,26 @@
       "total_interactions": 266,
       "shares_per_1000_reach": 7.236,
       "saves_per_1000_reach": 9.967
+    },
+    {
+      "item_id": "curious-cold-drink-ko",
+      "media_id": "18132456538912203",
+      "permalink": "https://www.instagram.com/reel/DhkLkOjqQR8/",
+      "topic_family": "thermal",
+      "window_hours": 72,
+      "actual_age_hours": 80.381,
+      "captured_at": "2027-01-02T16:28:11.089009+00:00",
+      "views": 2121,
+      "reach": 1648,
+      "average_watch_time_ms": 11252,
+      "total_watch_time_ms": 18892889,
+      "likes": 6,
+      "comments": 0,
+      "shares": 1,
+      "saved": 10,
+      "total_interactions": 17,
+      "shares_per_1000_reach": 0.607,
+      "saves_per_1000_reach": 6.068
     }
   ]
 }
